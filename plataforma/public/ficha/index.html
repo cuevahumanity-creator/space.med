@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es" data-tema="dia">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ficha de datos fundamentales · space.med</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/comun/space.css">
+<style>
+  body { background: #e9eef4; }
+  .hoja-a4 { max-width: 860px; margin: 28px auto; background: #fff; color: #0b1b2e; border-radius: 8px; box-shadow: 0 10px 40px rgba(16,40,70,.14); padding: 48px 56px; }
+  .hoja-a4 h1 { font-size: 26px; margin: 18px 0 2px; } .hoja-a4 h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .12em; color: #0068ff; margin: 28px 0 10px; border-bottom: 2px solid #e3e9f1; padding-bottom: 6px; }
+  .hoja-a4 p, .hoja-a4 li { font-size: 13px; line-height: 1.55; color: #22364d; }
+  .hoja-a4 table { width: 100%; border-collapse: collapse; font-size: 12px; margin: 6px 0; } .hoja-a4 th, .hoja-a4 td { border-bottom: 1px solid #e3e9f1; padding: 7px 6px; text-align: left; vertical-align: top; } .hoja-a4 th { background: #f4f7fa; font-size: 10.5px; text-transform: uppercase; letter-spacing: .08em; color: #5a6f86; }
+  .hoja-a4 td.n { text-align: right; font-variant-numeric: tabular-nums; }
+  .aviso-r { border: 2px solid #b77800; background: #fff8e6; border-radius: 10px; padding: 12px 14px; font-size: 12.5px; color: #4d3500; margin-top: 16px; }
+  .cab { display: flex; align-items: center; gap: 14px; justify-content: space-between; }
+  .cab img { height: 34px; }
+  .borr { font-size: 11px; font-weight: 800; letter-spacing: .12em; color: #c62828; border: 1.5px solid #c62828; border-radius: 6px; padding: 3px 8px; }
+  .barra-acc { max-width: 860px; margin: 18px auto 0; display: flex; gap: 8px; justify-content: flex-end; }
+  .ev { opacity: 1; }
+  @media print { body { background: #fff; } .barra-acc { display: none; } .hoja-a4 { box-shadow: none; margin: 0; padding: 0; max-width: none; } h2 { break-after: avoid; } table { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<div class="barra-acc"><button class="btn" id="imprimir">Imprimir o guardar en PDF</button></div>
+<article class="hoja-a4" id="ficha"><p>Cargando…</p></article>
+<script type="module" src="/ficha/ficha.js"></script>
+</body>
+</html>

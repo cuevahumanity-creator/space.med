@@ -1,0 +1,14 @@
+{
+  "name": "space-med",
+  "version": "0.8.0",
+  "description": "space.med: sociedad de inversión del modelo CUEVA. Consola de dirección, app del inversor (PWA), libro mayor auditado y billeteras Ethereum.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs --dev --simular",
+    "marca": "node herramientas/marca.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  }
+}

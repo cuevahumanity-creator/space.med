@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es" data-tema="noche">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>space.med · Laboratorio de IAs</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/comun/space.css">
+<link rel="stylesheet" href="/laboratorio/lab.css">
+<meta name="sm-canal" content="consola">
+</head>
+<body>
+<header class="lab-cab">
+  <div class="lab-marca">
+    <img src="/marca/space-med-simbolo.svg" alt="" class="lab-simbolo">
+    <div>
+      <div class="eti">space.med · beta aislada</div>
+      <h1>La Cueva de agentes <span class="grad">· Laboratorio de IAs</span></h1>
+    </div>
+  </div>
+  <div class="lab-estado" id="estadoSup"></div>
+  <div class="lab-ctrl">
+    <span class="vivo off" id="vivo">En vivo</span>
+    <button class="btn sec peq" id="bPausa" title="Pausar o reanudar a los agentes">Pausa</button>
+    <button class="btn sec peq" id="bPaso" title="Un turno a mano">Un turno</button>
+    <button class="btn sec peq" id="bMcp" title="Conectar un agente externo por MCP">MCP</button>
+    <button class="btn fant peq" id="bTema" title="Modo claro / oscuro">Modo claro</button>
+    <a class="btn fant peq" href="/consola/">Consola</a>
+  </div>
+</header>
+<div class="aviso-lab">Todo lo de esta página es una <b>simulación aislada</b>: libro y datos propios, ningún inversor real, ningún euro real. La IA propone y el comité de agentes decide <b>dentro</b> del laboratorio; para salir a la plataforma, una persona de la dirección lo eleva y otra decisión humana lo aprueba.</div>
+
+<main class="lab-rejilla">
+  <section class="card c-grafo"><header><h3>Agentes e interacciones</h3><span class="sp"></span><a class="btn med peq" href="/laboratorio/cueva.html">Entrar en la Cueva</a><span class="dim peq-t" id="grafoInfo"></span></header><canvas id="cvGrafo" height="380"></canvas><div class="leyenda" id="agentesLista"></div></section>
+  <section class="card c-red"><header><h3>Red neuronal propia</h3><span class="sp"></span><a class="btn med peq" href="/laboratorio/red.html">Entrar en la red</a><span class="pill acc" id="redArq">—</span></header><canvas id="cvRed" height="300"></canvas><canvas id="cvPerdida" height="110"></canvas><div class="dim peq-t" id="redInfo"></div></section>
+  <section class="card c-con"><header><h3>Conectores y libro</h3></header><div id="conectores"></div></section>
+  <section class="card c-mapa"><header><h3>Cadena de bloques espacial</h3><span class="sp"></span><span class="pill" id="cadenaOk">—</span></header>
+    <div class="zonas" id="zonas"></div><canvas id="cvMapa" height="360"></canvas>
+    <div class="fila-form"><input id="inRc" placeholder="Referencia catastral (14 caracteres)" maxlength="20"><button class="btn sec peq" id="bRc">Añadir de Catastro</button><select id="selZona"></select><button class="btn sec peq" id="bExplorar">Explorar zona</button><button class="btn sec peq" id="bAnuncio" title="Un anuncio real de suelo (Idealista, Fotocasa…) aunque no tenga ubicación exacta ni referencia catastral">Añadir anuncio real</button></div>
+    <div class="bloques" id="bloques"></div></section>
+  <section class="card c-evo"><header><h3>Evolución de proyectos</h3><span class="sp"></span><span class="pill" id="genInfo">—</span></header><svg id="svgEvo" viewBox="0 0 600 200" preserveAspectRatio="none"></svg><div class="pobl" id="poblacion"></div></section>
+  <section class="card c-ambitos"><header><h3>Ámbitos de estudio · ¿dónde buscan los agentes?</h3><span class="sp"></span><span class="dim peq-t" id="ambInfo"></span></header>
+    <div class="fila-form"><input id="inAmbito" placeholder="Sóller · Girona · Comunitat Valenciana · España…" maxlength="80">
+      <select id="selNivel"><option value="">nivel automático</option><option value="municipio">municipio</option><option value="provincia">provincia</option><option value="comunidad">comunidad</option><option value="nacional">nacional</option></select>
+      <select id="selPrio" title="Prioridad: cuánto esfuerzo le dedican"><option value="1">prioridad 1</option><option value="2">prioridad 2</option><option value="3" selected>prioridad 3</option><option value="4">prioridad 4</option><option value="5">prioridad 5</option></select>
+      <input id="inObjetivo" type="number" min="1" max="50" placeholder="objetivo: n.º de aprobados (opcional)" style="max-width:230px">
+      <button class="btn peq" id="bAmbito">Encargar a los agentes</button></div>
+    <div class="ambitos" id="ambitos"></div></section>
+  <section class="card c-act"><header><h3>Actividad en tiempo real</h3><span class="sp"></span><span class="dim peq-t" id="actInfo"></span></header><div class="actividad" id="actividad"></div></section>
+  <section class="card c-debate"><header><h3>Debates del comité</h3><span class="sp"></span><span class="dim peq-t">cada voto, en el libro del laboratorio</span></header><div class="proy-chips" id="proyChips"></div><div class="debate" id="debate"></div></section>
+  <section class="card c-camp"><header><h3>Campañas de captación</h3><span class="sp"></span><span class="pill violet">inversores sintéticos</span></header><div id="campanas"></div></section>
+  <section class="card c-cerebros"><header><h3>Cerebros</h3><span class="sp"></span><span class="dim peq-t">local siempre · Claude opcional con tope de gasto</span></header><div id="cerebros"><div class="dim">Cargando…</div></div></section>
+  <section class="card c-tarjetas"><header><h3>Proyectos aprobados por los agentes</h3><span class="sp"></span><span class="dim peq-t">estimación Monte Carlo sobre el motor del dossier</span><a class="btn fant peq" href="/consola/#/aprobados" target="_blank">Ver todos, ordenar y filtrar</a></header><div class="tarjetas" id="tarjetas"></div></section>
+</main>
+<script type="module" src="/laboratorio/lab.js"></script>
+</body>
+</html>

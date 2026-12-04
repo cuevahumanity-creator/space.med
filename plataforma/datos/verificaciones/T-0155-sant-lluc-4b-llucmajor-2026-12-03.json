@@ -1,0 +1,55 @@
+{
+  "terreno": "T-0155",
+  "fecha": "2026-12-03",
+  "rc": "9163923DD7696S",
+  "clase": "urbano",
+  "punto": { "lat": 39.443618, "lon": 2.755547, "fuente": "centro de la parcela en el WFS INSPIRE de Catastro" },
+  "catastro": {
+    "rc": "9163923DD7696S", "clase": "UR", "superficieSuelo": 1063, "direccion": "CL SANT LLUC 4(B), 07609 LLUCMAJOR",
+    "elementos": [
+      { "rc": "9163923DD7696S0001KH", "uso": "Residencial", "construida": 282, "anio": 2008, "cuota": 50.5, "detalle": "vivienda unifamiliar: 126 m² en planta baja, 78 m² en planta 1, 67 m² de aparcamiento en sótano y 11 m² de porche" },
+      { "rc": "9163923DD7696S0002LJ", "uso": "Obras de urbanización y jardinería, suelos sin edificar", "construida": 0, "anio": 2009, "cuota": 49.5, "detalle": "Catastro registra una vivienda unifamiliar de 215 m² en este elemento, pero la ortofoto del PNOA muestra el suelo vacío" }
+    ]
+  },
+  "planeamiento": {
+    "clasificacion": "SU", "calificacion": "5 urbana jardín A", "codigo": "PGOU85_UJ-A5N (MUIB RE_EU_UJ_A5N, extensiva unifamiliar)",
+    "plan": "Revisión y adaptación del Plan General Municipal de Ordenación de Llucmajor (vigente desde el 13-12-1985)",
+    "parametros": { "plantas": 2, "alturaM": 7.5, "ocupacion": 0.6, "edificabilidad": 1, "m2PorVivienda": 80, "parcelaMinima": 150, "fachadaMinima": 8, "retranqueo": 3, "profundidadEdificable": 25, "uso": "residencial unifamiliar predominante; turístico y administrativo compatibles" },
+    "aviso": "El MUIB solo tiene carácter informativo: no sustituye a la normativa aprobada y publicada"
+  },
+  "urbanismo": {
+    "plantasMax": 2, "edificable": 428, "ocupable": 316, "evidencia": "validar",
+    "nota": "428 m² = proyecto de 4 pisos aprobado en su día (licencia caducada), según el anuncio de Victoria AM. Los anuncios declaran 664 y 300 m², y Catastro registra 215 m² en el elemento 0002. Ocupable 316 m² = 49,5 % del 60 % de 1.063 m². Validar con la cédula urbanística, la nota simple y los estatutos de la propiedad horizontal"
+  },
+  "ventaEntorno": {
+    "criterio": "casas adosadas o pareadas en venta en Sa Torre (Idealista, 3-12-2026), de 120 a 450 m², del estilo de nuestros modelos (viviendas en hilera o pareadas en parcela compartida)",
+    "comparables": [
+      { "portal": "idealista", "referencia": "113174420", "url": "https://www.idealista.com/inmueble/113174420/", "precio": 549000, "m2": 120, "texto": "chalet adosado, Sa Torre" },
+      { "portal": "idealista", "referencia": "112611904", "url": "https://www.idealista.com/inmueble/112611904/", "precio": 618000, "m2": 142, "texto": "chalet adosado, Sa Torre" },
+      { "portal": "idealista", "referencia": "110737400", "url": "https://www.idealista.com/inmueble/110737400/", "precio": 783000, "m2": 150, "texto": "chalet pareado, Sa Torre, parcela de 330 m²" },
+      { "portal": "idealista", "referencia": "109716537", "url": "https://www.idealista.com/inmueble/109716537/", "precio": 599000, "m2": 154, "texto": "chalet adosado, Calle de Sant Lluc 4 A (misma calle)" },
+      { "portal": "idealista", "referencia": "111176136", "url": "https://www.idealista.com/inmueble/111176136/", "precio": 609900, "m2": 200, "texto": "chalet adosado, Sa Torre" },
+      { "portal": "idealista", "referencia": "98586165", "url": "https://www.idealista.com/inmueble/98586165/", "precio": 925000, "m2": 300, "texto": "chalet pareado, Calle de l'Ossa Major 46, Sa Torre" }
+    ]
+  },
+  "hallazgos": [
+    "Catastro (9163923DD7696S) da suelo urbano (UR) de 1.063 m² en propiedad horizontal: el elemento 0001 es una vivienda de 2008 (282 m², cuota 50,5 %) y el 0002 es suelo sin edificar (cuota 49,5 %); la ortofoto del PNOA muestra la casa al sureste y el resto vacío.",
+    "Planeamiento (MUIB, informativo): suelo urbano, calificación «5 urbana jardín A» del PGOU de Llucmajor (1985): 2 plantas y 7,5 m, ocupación 60 %, 1 m²/m², 80 m² de solar por vivienda.",
+    "El anuncio que dice «Urbanizable» (Bekkers, 318.000 €) describe un «solar edificable» con acceso por vía urbana, y su web lo titula «solar urbano»: la etiqueta está mal puesta.",
+    "Lo que se vende es, casi seguro, el elemento 0002 (la cuota del 49,5 % y su edificabilidad), no un solar libre de 1.063 m².",
+    "Está en es Puigderrós (Idealista lo llama Sa Torre), en el interior: su mercado no es el de Badia Blava y Maioris; las casas adosadas y pareadas del entorno se piden a unos 4.100 €/m²."
+  ],
+  "condiciones": [
+    "propiedad horizontal: pedir la nota simple y los estatutos para saber qué se vende exactamente (elemento 0002) y qué edificabilidad le corresponde",
+    "cédula urbanística o informe del Ayuntamiento de Llucmajor (calificación UJ-A5N): edificabilidad que queda, si se admite plurifamiliar y si el proyecto aprobado se puede reactivar (licencia caducada)"
+  ],
+  "fuentes": [
+    "Catastro, Consulta_DNPRC: https://ovc.catastro.meh.es/OVCServWeb/OVCWcfCallejero/COVCCallejero.svc/json/Consulta_DNPRC?RefCat=9163923DD7696S",
+    "Catastro, WFS INSPIRE de parcelas (superficie y geometría): https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx",
+    "IGN, ortofoto PNOA: https://www.ign.es/wms-inspire/pnoa-ma",
+    "CartoCiudad (IGN), portales de Calle Sant Lluc (Llucmajor)",
+    "Govern de les Illes Balears, MUIB (identidad 260999): http://muib.caib.es/mapurbibfront/normativa.jsp?identitat=260999",
+    "Idealista 112570090 (Victoria AM, 339.600 €) y 112832833 (Bekkers, 318.000 €), leídos el 3-12-2026",
+    "Idealista, viviendas en venta en Sa Torre (Llucmajor), páginas 1 y 2, 3-12-2026"
+  ]
+}

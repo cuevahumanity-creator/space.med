@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es" data-tema="noche">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>space.med · Consola</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/comun/space.css">
+<link rel="stylesheet" href="/consola/consola.css">
+<meta name="sm-canal" content="consola">
+</head>
+<body>
+<div class="marco">
+  <aside class="lateral">
+    <a class="logo" href="#/panel" title="space.med"><img src="/marca/space-med-logo.svg" alt="space.med" class="logo-osc"><img src="/marca/space-med-logo-claro.svg" alt="space.med" class="logo-cla"></a>
+    <div class="sub eti">Consola de dirección</div>
+    <nav id="nav"></nav>
+    <div class="pie-lat">
+      <div class="motor-mini" id="motorMini"></div>
+      <div class="eti dim" style="margin-top:10px">Modelo CUEVA · C01 → C09</div>
+    </div>
+  </aside>
+  <div class="cuerpo">
+    <header class="barra-sup">
+      <button class="btn fant peq menu-movil" id="menuMovil" aria-label="Menú">☰</button>
+      <div><div class="eti" id="miga">space.med</div><h1 id="titulo">Panel</h1></div>
+      <div class="sp"></div>
+      <div class="busca"><svg class="ic s" viewBox="0 0 24 24"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"/></svg><input id="busca" placeholder="Buscar o ir a…" autocomplete="off"><span class="kbd">Ctrl K</span></div>
+      <div class="cabeza" id="cabeza" title="Cabeza del libro mayor (último hash encadenado)"></div>
+      <span class="vivo off" id="vivo">En vivo</span>
+      <button class="btn fant peq" id="tema" title="Cambiar tema"></button>
+      <div class="usuario" id="usuario"></div>
+    </header>
+    <main id="vista" class="vista"></main>
+  </div>
+</div>
+<script type="module" src="/consola/consola.js"></script>
+</body>
+</html>

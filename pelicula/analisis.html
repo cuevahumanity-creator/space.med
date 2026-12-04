@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>c</title>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script></head><body><pre id="log"></pre>
+<script src="datos.js"></script><script src="geo.js"></script><script src="geo-p.js"></script><script src="catalogo.js"></script><script src="proyecto.js"></script>
+<script src="guion.js"></script><script src="motor.js"></script><script src="capa.js"></script><script src="vidrio.js"></script><script src="musica.js"></script><script src="pelicula.js"></script>
+<script type="module" src="mundo.js"></script>
+<script>
+window.addEventListener('mundo-listo', () => { const G = window.GUION, fps = 30, N = Math.floor(G.DUR * fps), out = [];
+  // velocidad de pantalla: desplazamiento de la cámara relativo a la distancia + giro de la dirección de mirada, por fotograma
+  const cam = (t) => window.MUNDO.camara(t); let prev = cam(0), prevV = 0; const vs = [];
+  for (let i = 1; i <= N; i++) { const t = i / fps, c = cam(t), dp = Math.hypot(c.pos.x - prev.pos.x, c.pos.y - prev.pos.y, c.pos.z - prev.pos.z) / Math.max(c.d, 1e-6);
+    const d1 = [prev.obj.x - prev.pos.x, prev.obj.y - prev.pos.y, prev.obj.z - prev.pos.z], d2 = [c.obj.x - c.pos.x, c.obj.y - c.pos.y, c.obj.z - c.pos.z], n1 = Math.hypot(...d1), n2 = Math.hypot(...d2);
+    const ang = Math.acos(Math.max(-1, Math.min(1, (d1[0] * d2[0] + d1[1] * d2[1] + d1[2] * d2[2]) / (n1 * n2)))); const v = dp + ang; vs.push([t, v]); prev = c; }
+  // tirones: aceleración relativa grande (salto de velocidad entre fotogramas) fuera de los cortes
+  for (let i = 1; i < vs.length - 1; i++) { const [t, v] = vs[i], a = Math.abs(vs[i + 1][1] - 2 * v + vs[i - 1][1]); if (a > 0.004 && v < 0.5) out.push(`tirón t=${t.toFixed(2)} (compás ${(t / G.BAR).toFixed(2)}) v=${v.toFixed(4)} acc=${a.toFixed(4)}`); }
+  // paradas: velocidad casi nula entre dos tramos en movimiento
+  for (let i = 15; i < vs.length - 15; i++) { const v = vs[i][1]; if (v < 0.0004 && vs[i - 15][1] > 0.003 && vs[i + 15][1] > 0.003) out.push(`parada t=${vs[i][0].toFixed(2)} (compás ${(vs[i][0] / G.BAR).toFixed(2)})`); }
+  const mx = vs.reduce((m, x) => (x[1] > m[1] ? x : m), [0, 0]); out.push(`máxima velocidad ${mx[1].toFixed(4)} en t=${mx[0].toFixed(2)} (compás ${(mx[0] / G.BAR).toFixed(2)})`);
+  document.getElementById('log').textContent = out.join('\n') || 'sin incidencias'; document.title = 'listo'; });
+</script></body></html>

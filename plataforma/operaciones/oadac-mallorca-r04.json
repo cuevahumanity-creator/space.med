@@ -1,0 +1,715 @@
+{
+ "formato": "spacemed-dossier/1",
+ "titulo": "OADAC Mallorca · Dossier de inversión: Bellavista y Badia Blava",
+ "revision": "R04",
+ "fecha": "2 de diciembre de 2026",
+ "archivo": "Mallorca_Comparativa_Local.html",
+ "huella": {
+  "algoritmo": "sha256",
+  "valor": "16246ac52db50778b45b21019232a51c89ed35ed3d25e051229af8a3fbb80a0d",
+  "bytes": 7254737
+ },
+ "importado": "2026-12-02T12:10:01.543Z",
+ "nota": "Datos del dossier tal cual (sin imágenes). Las imágenes se guardan en public/proyectos/oadac-mallorca/. El motor económico está portado sin cambios en public/comun/dossier-finanzas.mjs.",
+ "imagenes": {
+  "portada": "/proyectos/oadac-mallorca/portada.jpg",
+  "materiales": "/proyectos/oadac-mallorca/materiales.jpg",
+  "ortofoto": "/proyectos/oadac-mallorca/ortofoto.jpg"
+ },
+ "date": "2 de diciembre de 2026",
+ "quality": [
+  {
+   "id": "envolvente",
+   "icon": "layers",
+   "title": "Estructura y envolvente",
+   "tag": "Base técnica",
+   "intro": "Sistema industrializado fabricado en Mallorca, con estructura, cerramientos y uniones coordinados en un único proyecto.",
+   "specs": [
+    "Topografía y geotecnia como base de la cimentación. Movimiento de tierras y cimentación figuran en una partida propia, separada del precio de vivienda.",
+    "Estructura y forjados dimensionados para la parcela, cargas y programa. El proyecto resolverá anclajes, juntas, apoyos, tolerancias, protección frente a corrosión y fuego.",
+    "Envolvente con aislamiento continuo y tratamiento de puentes térmicos. Revestimiento exterior de aspecto mineral en rosado suave, sujeto a muestra física.",
+    "Cubierta plana con pendientes, aislamiento, impermeabilización, protección, petos, sumideros y rebosaderos definidos. Terrazas con acabado apto para exterior."
+   ],
+   "proposal": "Expediente de fabricación por componentes, con identificación, controles y fotografías de uniones antes de ocultarlas. Refuerzo de la revisión de durabilidad para el ambiente insular.",
+   "close": "Sistema y fabricante, composiciones y espesores, cálculo, muestra de fachada y plan de control. Las prestaciones se fijarán mediante proyecto, sin atribuir una certificación energética todavía no emitida.",
+   "refs": [
+    "S27",
+    "L4"
+   ]
+  },
+  {
+   "id": "carpinterias",
+   "icon": "window",
+   "title": "Carpintería exterior blanca",
+   "tag": "Color fijado",
+   "intro": "Blanco como acabado de referencia para ventanas y puertas exteriores. Una imagen luminosa y coordinada con la arquitectura Natura.",
+   "specs": [
+    "Propuesta de sistema: aluminio con rotura de puente térmico y acabado lacado blanco. Selección de la tonalidad y brillo mediante muestra; se propone blanco RAL 9016 para su aprobación.",
+    "Doble acristalamiento bajo emisivo; control solar por orientación y vidrios de seguridad donde correspondan. Prestaciones térmicas, acústicas y de estanqueidad definidas por hueco.",
+    "Cuadro de carpinterías con dimensiones, tipo de apertura, premarcos, sellados, umbrales, herrajes y mantenimiento. Puerta de acceso con cerradura y elementos de seguridad identificados.",
+    "Protección solar y oscurecimiento de dormitorios coordinados con las lamas de la pérgola y la exposición de cada fachada."
+   ],
+   "proposal": "Comparar sistemas por prestaciones del conjunto instalado y resistencia al ambiente, además del precio. Incorporar control fotográfico de sellados y prueba funcional de cada hueco.",
+   "close": "Marca y serie, composición del vidrio, valores por hueco, tonalidad exacta, protección solar y cerradura. Mosquiteras y motorización se valoran como opciones, cuando no formen parte del alcance necesario.",
+   "refs": [
+    "L4",
+    "B1",
+    "B2"
+   ]
+  },
+  {
+   "id": "pergola",
+   "icon": "sun",
+   "title": "La pérgola Natura original",
+   "tag": "Diseño fijado",
+   "intro": "Se conserva la pérgola del Natura original, con su lenguaje de lamas y celosías. La vivienda se plantea sin garaje.",
+   "specs": [
+    "Elemento de sombra integrado en el precio objetivo de vivienda. Su superficie, geometría, número de piezas y fijaciones se medirán con la arquitectura definitiva.",
+    "Propuesta de madera apta para uso exterior, tono natural, protección de testas y herrajes compatibles con la exposición de la parcela.",
+    "Cálculo de viento, deformaciones y anclajes; coordinación con fachada, estructura e impermeabilización. Acceso para conservación y sustitución de lamas.",
+    "La pérgola no se presenta como cubierta estanca. Un cierre o protección de lluvia adicional requerirá definición específica."
+   ],
+   "proposal": "Entregar ficha de mantenimiento, producto de protección recomendado y frecuencia según exposición. Diseñar elementos sustituibles para reducir el coste de conservación.",
+   "close": "Especie o producto, sección, acabado, tratamiento, geometría y detalle de anclajes. Cualquier cambio de material conservará la coherencia estética y requerirá aprobación.",
+   "refs": [
+    "G01",
+    "L4"
+   ]
+  },
+  {
+   "id": "interiores",
+   "icon": "tile",
+   "title": "Interiores cálidos y continuos",
+   "tag": "Estándar propuesto",
+   "intro": "Una paleta de blancos, piedra clara y madera natural que aporta continuidad entre las estancias y los espacios exteriores.",
+   "specs": [
+    "Pavimento porcelánico de aspecto pétreo, formato base propuesto 60 × 60 cm. Exterior coordinado, con resbaladicidad adecuada a cada zona. Rodapiés, juntas y soporte definidos.",
+    "Paredes y techos en blanco cálido, con soluciones específicas para zonas húmedas. Tabiquería y trasdosados con prestaciones acústicas, refuerzos y registros necesarios.",
+    "Puertas interiores lacadas en blanco, herrajes resistentes y burlete. Armarios definidos por recinto, con barra, balda y distribución interior acordada.",
+    "Escalera, pasamanos y barandillas conforme a proyecto, coordinados en acabado y seguridad de uso."
+   ],
+   "proposal": "Cerrar una ficha por estancia con muestra, código, cantidad y colocación. La selección coordinada permite comparar ofertas y controlar sustituciones.",
+   "close": "Programa, mediciones, formatos, referencias de producto y listado de armarios. El mobiliario suelto, decoración y textiles se identificarán aparte.",
+   "refs": [
+    "L4",
+    "B1",
+    "B2"
+   ]
+  },
+  {
+   "id": "cocina",
+   "icon": "kitchen",
+   "title": "Cocina equipada y funcional",
+   "tag": "Estándar propuesto",
+   "intro": "Frentes claros, almacenaje bien resuelto y superficies de mantenimiento sencillo, con una lista de suministro completa.",
+   "specs": [
+    "Módulos de cocina según distribución aprobada; frentes resistentes en blanco o tono claro, cajones con cierre amortiguado y herrajes de uso intensivo.",
+    "Encimera sinterizada o alternativa equivalente valorada, fregadero y grifería monomando. Encuentros, copetes y sellados incluidos en la definición.",
+    "Propuesta de dotación: placa de inducción, horno, extracción, frigorífico y lavavajillas. Las marcas, modelos, integración y conexiones quedarán en una relación expresa.",
+    "Iluminación de trabajo y puntos eléctricos coordinados con el plano de módulos y los equipos."
+   ],
+   "proposal": "Concentrar las selecciones en una ficha cerrada de cocina, que diferencie suministro, montaje, conexión y puesta en funcionamiento.",
+   "close": "Distribución, mediciones, encimera, modelos de electrodomésticos y coste del conjunto. La dotación propuesta debe conciliarse con la oferta cerrada de construcción.",
+   "refs": [
+    "B1",
+    "B3"
+   ]
+  },
+  {
+   "id": "banos",
+   "icon": "bath",
+   "title": "Baños completos",
+   "tag": "Estándar propuesto",
+   "intro": "Diseño claro, materiales resistentes al agua y equipamiento definido por unidad.",
+   "specs": [
+    "Sanitarios de porcelana blanca, grifería monomando y ducha con solución impermeabilizada. Acabados coordinados con el pavimento interior.",
+    "Mampara con vidrio de seguridad, mueble de lavabo, espejo y accesorios identificados en el cuadro de equipamiento.",
+    "Propuesta de grifería termostática en ducha, a contrastar con el paquete económico y las condiciones de la instalación.",
+    "Refuerzos, pendientes, sellados, ventilación y registros previstos antes de cerrar paramentos."
+   ],
+   "proposal": "Inspeccionar la impermeabilización antes del revestimiento y documentar pruebas de agua, evacuación y sellados en el expediente de calidad.",
+   "close": "Número de baños según proyecto, modelos, formatos, cantidades y accesorios. No se asigna a una variante el equipamiento de otra sin revisar planos.",
+   "refs": [
+    "L4",
+    "B1"
+   ]
+  },
+  {
+   "id": "confort",
+   "icon": "climate",
+   "title": "Confort y eficiencia",
+   "tag": "Estándar propuesto",
+   "intro": "Climatización, agua caliente y ventilación concebidas como un conjunto, con control del ruido y facilidad de mantenimiento.",
+   "specs": [
+    "Propuesta de aerotermia para ACS y climatización zonificada. La elección de terminales, incluido el posible sistema por conductos, se resolverá por cálculo y comparación de costes.",
+    "Ventilación dimensionada para la vivienda y coordinada con extracción, condensaciones y calidad del aire. La recuperación de calor se estudiará como mejora diferenciada.",
+    "Redes completas de agua, saneamiento, electricidad y telecomunicaciones conforme al proyecto; cuadros identificados, llaves de corte y puntos de consumo definidos.",
+    "Equipos, potencias, ubicaciones y controles accesibles. Certificados, manuales y puesta en marcha documentados."
+   ],
+   "proposal": "Prever canalizaciones para fotovoltaica y recarga cuando sean útiles y compatibles con el proyecto. Separar las previsiones de los equipos efectivamente suministrados.",
+   "close": "Sistemas y potencias, ruido, rendimiento, mantenimiento, puntos eléctricos y ventilación. La etiqueta energética se comunicará según certificado, sin anticipar una letra.",
+   "refs": [
+    "L4",
+    "B3"
+   ]
+  },
+  {
+   "id": "exteriores",
+   "icon": "pool",
+   "title": "Piscina y espacios exteriores",
+   "tag": "Partidas separadas",
+   "intro": "Piscina privada y acondicionamiento exterior, con alcance propio y trazabilidad económica independiente de la vivienda.",
+   "specs": [
+    "Provisión nominal por vivienda: 25.000 € para piscina y 20.000 € para acometidas, cerramientos, accesos, drenaje y jardín.",
+    "Piscina definida por dimensiones, profundidad, estructura, impermeabilización, acabado, coronación, filtración, tratamiento y sala técnica.",
+    "Propuesta de jardín mediterráneo de demanda hídrica contenida, especies adaptadas y riego sectorizado. Definición de recorridos, cerramientos y drenaje.",
+    "En Badia Blava se contempla una piscina por vivienda. El tamaño se adaptará a cada parcela resultante; no se duplica automáticamente el vaso de la referencia conceptual."
+   ],
+   "proposal": "Pruebas de estanqueidad, puesta en servicio y visita de funcionamiento. Cubierta de seguridad y equipamiento adicional de piscina, como opciones a valorar.",
+   "close": "Plano de exteriores, dimensiones de piscina, puntos y derechos de conexión, longitudes y alturas de cerramientos. Coordinación de accesos y servicios independientes en la alternativa.",
+   "refs": [
+    "D01",
+    "D02",
+    "G02"
+   ]
+  },
+  {
+   "id": "calidad",
+   "icon": "shield",
+   "title": "Control de calidad y entrega",
+   "tag": "Protocolo propuesto",
+   "intro": "Cada requisito se relaciona con una evidencia y un responsable; la entrega se acompaña de documentación utilizable.",
+   "specs": [
+    "Plan de inspecciones por fabricación, montaje, trabajos ocultos y terminaciones. Producto instalado contrastado con ficha aprobada.",
+    "Pruebas de cubierta, presión, evacuación, protecciones, ventilación y funcionamiento de instalaciones según proyecto y régimen aplicable.",
+    "Recepción documentada con reservas y subsanaciones. La recepción de obra y la entrega al comprador son actos diferenciados.",
+    "Carpeta digital de obra ejecutada: certificados, manuales, garantías, mantenimiento y documentos administrativos exigibles para ocupación."
+   ],
+   "proposal": "Informe de calidad por hito, registro de no conformidades y visita explicativa de equipos. Termografía y ensayo de estanqueidad al aire como controles adicionales a presupuestar.",
+   "close": "Plan de pruebas, responsables, criterios de aceptación y documentación final. El estado digital no sustituye al ensayo, acta o firma técnica.",
+   "refs": [
+    "L1",
+    "L4",
+    "C01"
+   ]
+  }
+ ],
+ "options": [
+  [
+   "sun",
+   "Protección y uso",
+   "Mosquiteras, motorización y protección solar adicional por hueco."
+  ],
+  [
+   "energy",
+   "Energía y ventilación",
+   "Recuperación de calor, fotovoltaica y equipos de recarga; distinguir equipo de preinstalación."
+  ],
+  [
+   "audit",
+   "Ensayos adicionales",
+   "Termografía y estanqueidad al aire, con objetivo y momento de ensayo definidos."
+  ],
+  [
+   "pool",
+   "Piscina",
+   "Cubierta de seguridad y mejoras de tratamiento o equipamiento."
+  ]
+ ],
+ "investment": [
+  {
+   "title": "01 · Vehículos y destino del capital",
+   "icon": "structure",
+   "body": [
+    "Se propone una sociedad inversora que participe en una promotora específica por proyecto. La promotora será titular del suelo, contratará la ejecución y realizará la venta. Bellavista y Badia Blava se presentan como operaciones diferenciadas; el dossier no presupone ejecutar ambas simultáneamente.",
+    "La hipótesis económica destina 500.000 € de fondos propios a cada operación completa. Es una necesidad de capital modelizada, no una declaración de fondos captados ni un compromiso de aportación de un inversor concreto.",
+    "El pacto y los acuerdos de financiación definirán si las aportaciones se formalizan como capital, prima u otro instrumento admisible, así como su destino, derechos y condiciones."
+   ],
+   "note": "Por formalizar: identidad de vehículos y participantes, instrumento, ticket, porcentajes y calendario de desembolsos.",
+   "refs": [
+    "D01",
+    "F11"
+   ]
+  },
+  {
+   "title": "02 · Aprobaciones y conflictos de interés",
+   "icon": "check",
+   "body": [
+    "Propuesta de decisiones reservadas: adquisición y segregación, presupuesto y alcance iniciales, financiación y garantías, sobrecostes relevantes, contratación vinculada, precio de venta y distribución de fondos.",
+    "El pacto establecerá órgano competente, mayorías y umbrales. El acceso a CUEVA permite seguimiento; no confiere por sí facultades de gestión, contratación o dirección técnica.",
+    "Las relaciones entre inversora, promotora, constructora y operador de CUEVA se identificarán. Los contratos vinculados documentarán alcance, precio y aprobación del conflicto conforme al régimen aplicable."
+   ],
+   "note": "El margen de la constructora permanece en esa sociedad. El resultado mostrado corresponde a la promotora y no incorpora el beneficio industrial de la constructora como ingreso adicional.",
+   "refs": [
+    "D01",
+    "C01"
+   ]
+  },
+  {
+   "title": "03 · Financiación y uso de las reservas",
+   "icon": "wallet",
+   "body": [
+    "El modelo aplica primero fondos propios y financia después el déficit de caja, a un 6 % anual y mediante disposiciones. Plazo nominal: 24 meses; obra distribuida entre los meses 7 y 15.",
+    "No se incluyen anticipos de compradores. Las dos ventas de Badia Blava se sitúan al final del mes 24. No se presupone que una venta anticipada financie la segunda unidad.",
+    "La deuda máxima procede de una caja parcial: incorpora el IVA del suelo retenido hasta vender, pero no el IVA del resto de facturas. Oferta bancaria, garantías, límites, calendario fiscal y condiciones de liberación de cargas se definirán antes de comprometer financiación.",
+    "La contingencia equivale al 5 % de vivienda, cimentación, piscina y exteriores. Su utilización requiere cambio aprobado: se traslada a ejecución sin duplicar coste. La reserva de intereses es el interés simulado más un 10 %, redondeado al siguiente tramo de 5.000 €."
+   ],
+   "note": "No hay financiación comprometida en este dossier ni garantía de que un tercero cubra todo el déficit modelizado.",
+   "refs": [
+    "D01",
+    "H01",
+    "F1",
+    "F5"
+   ]
+  },
+  {
+   "title": "04 · Resultado, fiscalidad y distribuciones",
+   "icon": "chart",
+   "body": [
+    "El beneficio de proyecto se calcula como ventas sin IVA menos costes previstos, incluidas reservas. Es resultado estimado antes de Sociedades y no equivale a una rentabilidad individual prometida ni a caja ya distribuible.",
+    "La liquidación atenderá costes y obligaciones de la promotora, financiación, impuestos y reservas necesarias. La devolución de financiación y las distribuciones posteriores se ajustarán al instrumento, los acuerdos societarios y la liquidez efectiva.",
+    "La fiscalidad de la promotora depende de su situación y del grupo. Los escenarios ilustran el efecto del impuesto; no aplican automáticamente el 15 % de nueva creación a la filial.",
+    "La distribución desde la promotora a la inversora, los gastos de esta última y la fiscalidad de cada socio se analizarán aparte. No se atribuye al socio todo el beneficio de la promoción."
+   ],
+   "note": "Por acordar: participación económica, posibles comisiones o remuneraciones de gestión, prioridades de reparto y política de reservas. Los costes de estructura no incorporados expresamente siguen pendientes de valoración.",
+   "refs": [
+    "F2",
+    "F3",
+    "F4"
+   ]
+  },
+  {
+   "title": "05 · Información y seguimiento con CUEVA",
+   "icon": "audit",
+   "body": [
+    "CUEVA se plantea como el sistema auditor operativo, económico y documental de la inversora y sus proyectos: evidencia, contraste, hallazgo, aprobación y cierre.",
+    "Propuesta de servicio: expediente accesible al socio, actualización de lo registrado y publicado, cierre mensual y alertas relevantes. Cada dato conservará fuente, fecha, responsable y estado.",
+    "El informe relacionará presupuesto inicial, vigente y previsión final; contratado, certificado, facturado y pagado; avance físico y financiero; incidencias, reservas y acciones correctoras.",
+    "Las firmas técnicas, decisiones societarias y autorizaciones de pago permanecen en sus responsables. Este control no constituye por sí una auditoría legal de cuentas."
+   ],
+   "note": "La activación exigirá cargar el expediente real, probar permisos y validar el circuito completo de una certificación. El dossier define el servicio previsto y no acredita una conexión operativa ya implantada.",
+   "refs": [
+    "C01"
+   ]
+  },
+  {
+   "title": "06 · Salida, plazo y contingencias",
+   "icon": "calendar",
+   "body": [
+    "La salida económica prevista es la venta de las viviendas terminadas. Los 24 meses son una hipótesis de estudio y no un vencimiento de devolución garantizado.",
+    "Una demora de licencias, obras o comercialización puede aumentar costes y necesidad de fondos. El simulador permite valorar el efecto de aplazar la venta y variar precio o construcción.",
+    "El pacto regulará aportaciones adicionales, decisiones ante desviaciones, transmisión de participaciones, situaciones de bloqueo y salida anticipada. No se presume liquidez inmediata de la inversión."
+   ],
+   "note": "Principales condiciones previas: comprobación registral y urbanística, contratación cerrada, financiación viable y conciliación de la memoria con el presupuesto.",
+   "refs": [
+    "D01",
+    "U01",
+    "U02"
+   ]
+  },
+  {
+   "title": "07 · Cartera electrónica y nuevas inversiones",
+   "icon": "wallet",
+   "body": [
+    "Se prevé una cartera informativa que muestre posición en la inversora, exposición por promoción, importes comprometidos, aportados y distribuidos, conciliados con documentos societarios.",
+    "La contratación y el pago desde la interfaz requerirán definir vehículo, destinatarios, instrumento, proveedores habilitados y régimen aplicable. La custodia y los servicios de pago se asignarán a entidades habilitadas para la actividad correspondiente.",
+    "Una eventual representación digital de derechos se analizará según su naturaleza. La cartera no crea liquidez, garantía de capital o saldo retirable por mostrar una rentabilidad estimada."
+   ],
+   "note": "Desarrollo, integraciones y servicios externos se presupuestarán en la inversora. Esta presentación no activa captación ni servicios financieros.",
+   "refs": [
+    "F8",
+    "F9",
+    "F10",
+    "F11"
+   ]
+  },
+  {
+   "title": "08 · Alcance de esta presentación",
+   "icon": "file",
+   "body": [
+    "Documento informativo para valorar dos operaciones y su modelo de gestión. Las cifras son hipótesis identificadas; los precios de venta son objetivos de estudio, no tasaciones ni ventas aseguradas.",
+    "La arquitectura, mediciones, licencias, documentación de financiación y contratos definitivos completarán el expediente antes de los compromisos correspondientes. En Badia Blava, la segregación de 600 m² en dos partes se toma como premisa pendiente de documentación urbanística.",
+    "Los derechos y obligaciones de inversión se fijarán en el pacto, acuerdos e instrumentos firmados. El envío del dossier no acredita una aportación, adjudicación de obra o aceptación contractual."
+   ],
+   "note": "La información se utilizará para analizar la operación. El acceso a documentación adicional se gestionará según la función y autorización de cada destinatario.",
+   "refs": [
+    "D01",
+    "D02",
+    "U01",
+    "U02"
+   ]
+  }
+ ],
+ "works": [
+  {
+   "title": "01 · Objeto, precio y documentos",
+   "icon": "home",
+   "body": [
+    "Natura original, sin garaje, con pérgola original y carpinterías exteriores blancas. Producción en Mallorca. Base nominal de vivienda: 203 m² × 2.000 €/m², 406.000 € por unidad, con proyecto incluido.",
+    "Transporte local, grúa y montaje forman parte del alcance de vivienda de partida. Cimentación, piscina, exteriores, direcciones y legalización se identifican en partidas propias para evitar duplicidades.",
+    "Contrato, proyecto, mediciones, memoria y muestras se coordinarán por revisión. Una discrepancia se resolverá por escrito; no se presumirá incluida una mejora por figurar en una imagen o propuesta sin conciliación económica.",
+    "El precio objetivo se convertirá en oferta cerrada tras definir alcance, mediciones e interfaces. No se admite una revisión unilateral genérica ni una sustitución sin el procedimiento acordado."
+   ],
+   "note": "La selección de acabados de este dossier es la dirección de calidad propuesta. El presupuesto se mantiene y debe contrastarse con el paquete definitivo antes de cerrar precio.",
+   "refs": [
+    "D01",
+    "S10",
+    "L2",
+    "L3"
+   ]
+  },
+  {
+   "title": "02 · Certificaciones y pagos de obra",
+   "icon": "receipt",
+   "body": [
+    "Certificaciones mensuales por unidades ejecutadas, con medición del periodo y acumulada, precio, evidencias y revisión técnica. La aprobación económica corresponde al representante autorizado de la promotora.",
+    "Propuesta de procedimiento: revisión en diez días hábiles y pago a treinta días naturales desde factura válida y prestación conforme, respetando los límites legales. Las discrepancias se motivarán; la parte no controvertida exigible seguirá su curso.",
+    "La fabricación o los acopios fuera de parcela solo se certificarán con hito, valoración, identificación exclusiva, inspección, seguro, custodia y protección del pago definidos. Su importe se descontará al certificar montaje.",
+    "Factura y justificante se vincularán a la certificación. Un registro o una fotografía no equivalen por sí a aprobación o pago."
+   ],
+   "note": "Retenciones, avales y anticipos a proveedores se negociarán expresamente. No se aplican porcentajes automáticos no acordados.",
+   "refs": [
+    "S10",
+    "L6",
+    "C01"
+   ]
+  },
+  {
+   "title": "03 · Plazo, montaje y cambios",
+   "icon": "calendar",
+   "body": [
+    "El acta de inicio verificará proyecto, permisos, terreno y condiciones de implantación. El contrato fijará fabricación, cimentación, transporte, montaje, terminaciones y entrega.",
+    "Propuesta: comprobar accesos, firme para grúa, cotas, anclajes, acopios y seguridad al menos diez días hábiles antes del montaje. Las esperas exigirán causa, duración, evidencia y tarifa previamente acordada.",
+    "Toda modificación identificará alcance, medición, añadido, deducción de lo sustituido, coste neto y plazo. Revisión técnica y aprobación económica previas, salvo medidas urgentes indispensables de seguridad.",
+    "Las sustituciones justificarán prestaciones, aspecto, mantenimiento y garantía. Los cambios que afecten a compradores se tratarán conforme a sus derechos y al contrato."
+   ],
+   "note": "El calendario de 24 meses es económico. El plazo contractual se fijará con el proyecto y las condiciones de ejecución.",
+   "refs": [
+    "S10",
+    "L3"
+   ]
+  },
+  {
+   "title": "04 · Calidad, recepción y posventa",
+   "icon": "shield",
+   "body": [
+    "Plan de control, inspecciones, certificados y fichas de materiales con responsable y criterio de aceptación. Las unidades ocultas se documentarán antes del cierre conforme al procedimiento técnico.",
+    "Recepción mediante acta, con reservas concretas y subsanación cuando proceda. La entrega al comprador incluirá documentación de obra ejecutada, certificados, manuales, garantías y títulos de ocupación exigibles.",
+    "Se identificarán las pólizas, garantías y control técnico necesarios, incluido el seguro decenal exigible en la promoción para venta. Se mantienen los regímenes legales de responsabilidades y derechos del adquirente.",
+    "Posventa dentro del alcance de construcción de partida. Propuesta de primera respuesta: un día para incidencias críticas y dos días hábiles para el resto; el plazo de reparación dependerá del diagnóstico."
+   ],
+   "note": "El protocolo digital facilita gestión y evidencia; no condiciona el ejercicio de derechos legales al uso exclusivo de la plataforma.",
+   "refs": [
+    "L1",
+    "L4",
+    "L5"
+   ]
+  },
+  {
+   "title": "05 · Singularidades de Badia Blava",
+   "icon": "split",
+   "body": [
+    "Dos viviendas sobre una parcela de estudio de 600 m², suelo de 300.000 € y repercusión del 50 %: 150.000 € por unidad. Se estudia una promotora para las dos viviendas.",
+    "Antes de comprometer la implantación se documentarán segregación, parcela y fachada mínimas, ocupación, edificabilidad, accesos y retranqueos. Las superficies del generador son referencias conceptuales.",
+    "Los costes comunes se asignan al 50 % en el estudio. Las fincas, conexiones, cerramientos y posibles servidumbres se definirán en proyecto, contratos y escrituras.",
+    "Recepción, entrega y obligaciones de cada vivienda se identificarán separadamente. La financiación fijará la liberación de cargas por finca; vender una unidad no extingue las obligaciones de la otra."
+   ],
+   "note": "Provisión de segregación nominal: 4.000 € de expediente técnico/tasas, 2.000 € de escritura/registro y 2.250 € de AJD. Ofertas y base fiscal pendientes de comprobación.",
+   "refs": [
+    "D02",
+    "H01",
+    "U01",
+    "U02",
+    "F12"
+   ]
+  },
+  {
+   "title": "06 · Comercialización y entrega al comprador",
+   "icon": "key",
+   "body": [
+    "La oferta identificará vivienda, parcela, superficies, calidades, situación registral, cargas, permisos, precio total, forma de pago y condiciones de entrega.",
+    "Objetivos nominales por vivienda: Bellavista, 1.150.000 € sin IVA; Badia Blava, 950.000 € sin IVA. Con IVA del 10 %, equivalen a 1.265.000 € y 1.045.000 €, respectivamente.",
+    "No se contemplan anticipos de compradores en la financiación. Si se incorporan reservas o pagos a cuenta, se definirán devolución, plazos y garantías; se observará el régimen legal aplicable antes de cobrar.",
+    "Imágenes, planos y textos comerciales se coordinarán con la memoria aprobada. Los elementos opcionales se identificarán; los cambios y gastos se asignarán conforme a contratos válidos y derechos del comprador."
+   ],
+   "note": "La composición de materiales de este dossier es una ilustración de la dirección estética. No identifica marcas adjudicadas ni sustituye muestras, mediciones o fichas de producto.",
+   "refs": [
+    "L1",
+    "L2",
+    "L3",
+    "F7"
+   ]
+  },
+  {
+   "title": "07 · Incidencias y cierre contractual",
+   "icon": "file",
+   "body": [
+    "Los incumplimientos se comunicarán con hechos, documentos y remedio solicitado. Se establecerá subsanación proporcionada, con tratamiento específico de situaciones urgentes.",
+    "Una suspensión o terminación tendrá fundamento y comunicación; se protegerá la obra y se documentarán mediciones, acopios, custodia, obligaciones y liquidación.",
+    "Las compensaciones, retenciones, garantías de cumplimiento y penalizaciones, si se acuerdan, se definirán con límites y condiciones expresas. No se trasladan automáticamente cláusulas de otros expedientes.",
+    "Se propone una primera resolución técnica o económica entre representantes, seguida de los mecanismos pactados y legalmente aplicables. Se conservarán garantías y evidencias de las unidades ejecutadas."
+   ],
+   "note": "Anexos de cierre: proyecto y mediciones, memoria y muestras, interfaces, calendario, pagos, pólizas, protocolo CUEVA y responsables.",
+   "refs": [
+    "S10",
+    "L1",
+    "L3",
+    "L6"
+   ]
+  }
+ ],
+ "labels": {
+  "A01": "Parcela",
+  "A02": "AJD de compra",
+  "A03": "Notaría, registro y gestión de compra",
+  "A04": "Construcción con proyecto",
+  "A05": "Movimiento de tierras y cimentación",
+  "A06": "Piscina instalada y puesta en marcha",
+  "A07": "Acometidas, cerramientos, accesos, drenaje y jardín",
+  "A08": "Direcciones técnicas y seguridad",
+  "A09": "Topografía, geotecnia y ensayos",
+  "A10": "Licencias, ICIO y tasas",
+  "A11": "Obra nueva, registro y documentación de entrega",
+  "A12": "Plusvalía municipal",
+  "B01": "Contingencia",
+  "B02": "Asesoría jurídica, fiscal y societaria",
+  "B03": "Marketing y material comercial",
+  "B04": "Comisión de venta",
+  "B05": "IBI, suministros, vigilancia y mantenimiento",
+  "B06": "Gastos de financiación",
+  "B07": "Reserva de intereses",
+  "A13": "Expediente técnico y tasas de segregación",
+  "A14": "Notaría y registro de segregación",
+  "A15": "AJD de segregación"
+ },
+ "rules": {
+  "A01": [
+   "Acuerdo del promotor",
+   "300.000 € total, 150.000 € por unidad. Reparto 50/50."
+  ],
+  "A02": [
+   "1,5 % del suelo; hipótesis",
+   "1,5 % de 300.000 €. Compra ordinaria sujeta a IVA; confirmar operación."
+  ],
+  "A03": [
+   "Provisión 3.000 €",
+   "Una adquisición: 3.000 € compartidos, 1.500 € por unidad."
+  ],
+  "A04": [
+   "203 m² × 2.000 €/m²",
+   "2 × 203 m² × 2.000 €/m². Proyecto incluido; precio de constructora."
+  ],
+  "A05": [
+   "Provisión 25.000 €",
+   "25.000 € por vivienda; sin ahorro de escala anticipado."
+  ],
+  "A06": [
+   "Provisión 25.000 €",
+   "Una piscina por vivienda, 25.000 € cada una. Dimensión por definir."
+  ],
+  "A07": [
+   "Provisión 20.000 €",
+   "20.000 € por unidad; delimitar redes independientes y linderos."
+  ],
+  "A08": [
+   "Provisión 5.000 €",
+   "5.000 € por unidad; sin descuento técnico supuesto."
+  ],
+  "A09": [
+   "Provisión 4.500 €",
+   "4.500 € por unidad; pendiente de oferta conjunta."
+  ],
+  "A10": [
+   "Provisión 16.000 €",
+   "16.000 € por unidad; liquidaciones de Llucmajor pendientes."
+  ],
+  "A11": [
+   "Provisión 6.000 €",
+   "6.000 € por unidad. No incluye expediente de segregación."
+  ],
+  "A12": [
+   "Provisión 5.000 €",
+   "5.000 € por unidad, provisión conservadora; recalcular con datos catastrales."
+  ],
+  "A13": [
+   "No aplica",
+   "4.000 € total propuestos: documento técnico, coordinación y tasas."
+  ],
+  "A14": [
+   "No aplica",
+   "2.000 € total propuestos para escritura y registro de segregación."
+  ],
+  "A15": [
+   "No aplica",
+   "1,5 % sobre 150.000 €, mitad segregada antes de edificar. Base a verificar."
+  ],
+  "B01": [
+   "5 % de vivienda + cimentación + piscina + exteriores",
+   "5 % de 952.000 €; mismo porcentaje de reserva."
+  ],
+  "B02": [
+   "Provisión total 6.000 €",
+   "6.000 € total: una estructura de proyecto, compartida al 50 %."
+  ],
+  "B03": [
+   "Provisión 3.000 €",
+   "3.000 € por vivienda, 6.000 € total."
+  ],
+  "B04": [
+   "2 % de la venta sin IVA",
+   "2 % de 1.900.000 €, pagadero al cierre."
+  ],
+  "B05": [
+   "125 €/mes durante 24 meses",
+   "250 €/mes para dos unidades durante 24 meses."
+  ],
+  "B06": [
+   "Provisión 3.000 €",
+   "3.000 € por unidad; oferta bancaria pendiente."
+  ],
+  "B07": [
+   "Interés simulado + 10 %, redondeado al siguiente tramo de 5.000 €",
+   "Misma regla; 63.635,80 € simulados → reserva 70.000 €."
+  ]
+ },
+ "sources": {
+  "C01": {
+   "title": "CUEVA: sistema auditor operativo, económico y documental previsto para la inversora y las promotoras. Activación e integraciones de los expedientes por validar.",
+   "url": null
+  },
+  "F8": {
+   "title": "CNMV, servicios de financiación participativa y autorización de proveedores",
+   "url": "https://www.cnmv.es/portal/Legislacion/modelosn/modelosn?id=PFP"
+  },
+  "F9": {
+   "title": "Banco de España, autorización de servicios bancarios, de pago y dinero electrónico",
+   "url": "https://www.bde.es/wbe/es/punto-informacion/contenidos/autorizaciones-acreditaciones/autorizacion-inicio-actividad/"
+  },
+  "F10": {
+   "title": "CNMV, ámbito de MiCA y exclusión de los instrumentos financieros",
+   "url": "https://api.cnmv.es/portal/mica/regulacion-criptoactivos?lang=es"
+  },
+  "F11": {
+   "title": "Ley 22/2014, entidades de inversión colectiva de tipo cerrado: encaje a analizar según captación y política de inversión",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-11714"
+  },
+  "L6": {
+   "title": "Ley 3/2004, plazos de pago y morosidad en operaciones comerciales entre empresas",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21830"
+  },
+  "D01": {
+   "title": "Bases económicas de Bellavista y estructura inversora/promotora definidas por el promotor. Revisión de diciembre de 2026.",
+   "url": null
+  },
+  "S10": {
+   "title": "Torrelodones ACTUALIZADO, apartados Condiciones generales, Pago y Particulares. Archivo histórico, inventario S10",
+   "url": null
+  },
+  "S31": {
+   "title": "Presupuesto CUEVA + Placa Alveolar, Torrelodones, 2 páginas. Inventario S31",
+   "url": null
+  },
+  "S32": {
+   "title": "Presupuesto CUEVA Total, Torrelodones, 2 páginas. Inventario S32",
+   "url": null
+  },
+  "S27": {
+   "title": "Catálogo técnico EDRO V10, 92 páginas; manual de montaje V19, 26 páginas. Inventario S27 y S29",
+   "url": null
+  },
+  "G01": {
+   "title": "Generador de modelos, modelo natura, instantánea local modelo_ver.json. Referencia de concepto, no proyecto de ejecución",
+   "url": null
+  },
+  "B1": {
+   "title": "Atlántida Homes, memoria de calidades V.02/2025",
+   "url": "https://atlantidahomes.com/wp-content/uploads/2025/04/MEMORIA-CALIDADES-AH-2025.pdf"
+  },
+  "B2": {
+   "title": "MCM Casas, memoria de calidades, edición publicada 2026",
+   "url": "https://www.mcmcasas.com/casas-de-madera/memoria-de-calidades/"
+  },
+  "B3": {
+   "title": "Tu Casita Calidade, memoria de calidades y acabados, paquete básico",
+   "url": "https://www.tucasitacalidade.com.es/que-incluye-el-proyecto/memoria-de-calidades-y-acabados-paquete-basico/"
+  },
+  "L1": {
+   "title": "LOE, recepción, documentación, responsabilidades y garantías de anticipos",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-21567"
+  },
+  "L2": {
+   "title": "RD 515/1989, información al comprador de vivienda",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-11181"
+  },
+  "L3": {
+   "title": "TRLGDCU, publicidad, información y condiciones contractuales",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555"
+  },
+  "L4": {
+   "title": "Código Técnico de la Edificación, documentos oficiales",
+   "url": "https://www.codigotecnico.org/DocumentosCTE/DocumentosCTE.html"
+  },
+  "L5": {
+   "title": "Ley balear 7/2024, régimen administrativo y habitabilidad; texto consolidado",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-720"
+  },
+  "F1": {
+   "title": "AEAT, inversión del sujeto pasivo en ejecuciones de obra",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/iva/calculo-iva-repercutido-clientes/que-casos-no-tengo-que-iva/inversion-sujeto-pasivo.html"
+  },
+  "F2": {
+   "title": "AEAT, tipos del Impuesto sobre Sociedades",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/folleto-actividades-economicas/4-impuesto-sobre-sociedades/4_3-tipo-gravamen-cuota-integra.html"
+  },
+  "F3": {
+   "title": "Ley del Impuesto sobre Sociedades, arts. 21, 29 y 101",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328"
+  },
+  "F4": {
+   "title": "AEAT, exención sobre dividendos entre sociedades",
+   "url": "https://www3.agenciatributaria.gob.es/Sede/impuesto-sobre-sociedades/que-base-imponible-se-determina-sociedades/exenciones/exenciones-sobre-dividendos-rentas-derivadas-valores.html"
+  },
+  "F5": {
+   "title": "ATIB, ITPAJD y tipos de AJD",
+   "url": "https://www.atib.es/TA/contenido.aspx?Id=9854&lang=es"
+  },
+  "F6": {
+   "title": "ITPAJD, arts. 23, 25 y 26, reducción de capital y disolución",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359"
+  },
+  "F7": {
+   "title": "AEAT, compra de vivienda y tributación",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/iva/iva-operaciones-inmobiliarias/compro-vivienda-tengo-que-pagar-itp.html"
+  },
+  "D02": {
+   "title": "Instrucción del promotor de 02-12-2026: opción alternativa Badia Blava; dos viviendas, 600 m² de parcela, suelo 300.000 €, reparto 50/50 y venta 950.000 € por unidad.",
+   "url": null
+  },
+  "H01": {
+   "title": "Hipótesis de este estudio: 203 m²/vivienda, costes por unidad heredados, adquisición y asesoría compartidas, segregación 4.000 + 2.000 + AJD, 500.000 € de capital total, 24 meses y ventas simultáneas al cierre.",
+   "url": null
+  },
+  "G02": {
+   "title": "Generador de modelos, propuesta natura-4, versión 180, guardada 02-12-2026 08:31 UTC: una vivienda en Llucmajor. Superficies calculadas con el motor local geometria.superficies; evidencia conceptual.",
+   "url": null
+  },
+  "U01": {
+   "title": "Ley balear 12/2017 de urbanismo, arts. 159-161: parcelación, indivisibilidad y autorización.",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-806"
+  },
+  "U02": {
+   "title": "Ajuntament de Llucmajor, Urbanismo y Catastro; planeamiento y trámites.",
+   "url": "https://llucmajor.org/es/urbanismocatastro-pic"
+  },
+  "F12": {
+   "title": "Reglamento ITPAJD, art. 70.3: base imponible de la segregación. Hipótesis de segregación de una mitad antes de edificar.",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-15071"
+  },
+  "D03": {
+   "title": "Dirección de producto R04: carpintería exterior blanca y presentación para inversores. Selecciones propuestas pendientes de conciliación con oferta cerrada.",
+   "url": null
+  }
+ },
+ "promotora": "OADAC",
+ "notaNombre": "Decisión del usuario (2-dic-2026): la promotora se identifica como OADAC. La huella SHA-256 corresponde al archivo original importado."
+}

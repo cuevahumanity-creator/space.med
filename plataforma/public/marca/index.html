@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es" data-tema="noche">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marca space.med</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/comun/space.css">
+<style>
+  .m { max-width: 1120px; margin: 0 auto; padding: 36px 24px 60px; display: grid; gap: 22px; }
+  h1 { font-size: 40px; font-weight: 760; } h2 { font-size: 22px; margin-bottom: 12px; }
+  .lienzos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .lz { border-radius: 24px; padding: 44px 30px; display: grid; place-items: center; border: 1px solid var(--line); }
+  .lz img { max-width: 100%; height: 86px; }
+  .lz.osc { background: radial-gradient(90% 90% at 50% 100%, rgba(0,174,234,.18), transparent 60%), #040d18; }
+  .lz.cla { background: #f3f6fa; }
+  .anat { display: grid; grid-template-columns: 220px 1fr; gap: 26px; align-items: center; }
+  .anat img { width: 220px; height: 220px; }
+  .anat ol { margin: 0; padding-left: 20px; display: grid; gap: 10px; color: var(--t2); } .anat ol b { color: var(--t); }
+  .colores { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+  .col { border-radius: 18px; overflow: hidden; border: 1px solid var(--line); } .col i { display: block; height: 86px; } .col div { padding: 10px 12px; font-size: 12px; } .col b { display: block; font-size: 13px; }
+  .tipo .muestra { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; font-size: 44px; font-weight: 760; letter-spacing: -.03em; }
+  .descargas { display: flex; flex-wrap: wrap; gap: 8px; }
+  .iconos { display: flex; gap: 18px; align-items: end; } .iconos img { border-radius: 22%; }
+  @media (max-width: 800px) { .lienzos, .anat { grid-template-columns: 1fr; } .colores { grid-template-columns: repeat(2, 1fr); } }
+</style>
+</head>
+<body>
+<div class="m">
+  <a href="/" class="btn fant peq" style="justify-self:start">← Entrada</a>
+  <div><div class="eti">Identidad</div><h1>Marca <span class="grad">space.med</span></h1><p class="muted" style="max-width:720px">La sociedad de inversión del modelo CUEVA. La marca vive en la misma familia visual que el Puente, el Nexo y CUEVA Hogar —noche navy, cian, menta e ion— y añade su degradado «med»: del azul ion del espacio al menta del Mediterráneo.</p></div>
+  <section class="lienzos"><div class="lz osc"><img src="/marca/space-med-logo.svg" alt="space.med sobre fondo oscuro"></div><div class="lz cla"><img src="/marca/space-med-logo-claro.svg" alt="space.med sobre fondo claro"></div></section>
+  <section class="card anat"><img src="/marca/space-med-simbolo.svg" alt="Símbolo space.med">
+    <div><div class="fila"><h2 style="margin:0">El símbolo</h2><span class="pill acc">v2</span></div><ol style="margin-top:12px">
+      <li><b>La bóveda de cinco dovelas.</b> El arco ya no es un trazo: son cinco piezas prefabricadas separadas que juntas sostienen la bóveda. Es la idea de space.med —el capital convertido en piezas con identidad— y sigue siendo la boca de la CUEVA y el sol sobre el Mediterráneo.</li>
+      <li><b>La órbita y el punto menta.</b> Una órbita fina rodea la bóveda; el punto viaja por ella: el «.» de space.med, el satélite, el activo que se ve y se verifica desde arriba.</li>
+      <li><b>Las dos líneas</b> son el horizonte y la trama de 0,75 m sobre la que se construye todo en CUEVA.</li>
+      <li><b>El logotipo</b> no es una fuente: son trazos monolínea dibujados para la marca, ahora más finos y con más aire. Sus cuencos repiten la bóveda. Lo genera <span class="mono">herramientas/marca.mjs</span>; la v1 sigue en <a href="/marca/v1/space-med-logo.svg">marca/v1</a>.</li>
+    </ol></div></section>
+  <section class="lienzos"><div class="lz osc" style="gap:12px"><img src="/marca/space-med-simbolo-animado.svg" alt="Símbolo animado" style="height:150px" id="anim"><button class="btn fant peq" id="otraVez">Ver otra vez</button><div class="dim" style="font-size:12px">Logo animado: las dovelas se colocan una a una y el punto entra en órbita (bienvenida de la app)</div></div>
+    <div class="lz cla" style="gap:16px"><img src="/marca/space-med-logo-lema-claro.svg" alt="space.med con lema"><div style="font-size:12px;color:#5a6f86">Versión con lema para documentos y presentaciones</div></div></section>
+  <section class="card"><h2>Imagen</h2><p class="muted" style="margin-top:0">«Órbitas sobre la trama»: imagen generativa determinista. La trama de 0,75 m como cuadrícula, la bóveda de dovelas a gran escala y las órbitas con sus satélites (las promociones). Se usa de fondo en la bienvenida de la app y en la imagen para compartir.</p>
+    <img src="/marca/imagen-orbitas.svg" alt="Órbitas sobre la trama" style="width:100%;border-radius:18px;border:1px solid var(--line)">
+    <div class="eti" style="margin:16px 0 8px">Imagen para compartir (1200 × 630)</div><img src="/marca/og-space-med.svg" alt="Imagen para compartir" style="width:100%;max-width:720px;border-radius:14px;border:1px solid var(--line)"></section>
+  <section class="card"><h2>Evolución</h2><div class="fila wrap" style="gap:30px;align-items:center"><div style="text-align:center"><img src="/marca/v1/space-med-simbolo.svg" width="96" height="96" alt="v1"><div class="dim" style="font-size:12px">v1 · arco continuo</div></div><span class="dim" style="font-size:24px">→</span><div style="text-align:center"><img src="/marca/space-med-simbolo.svg" width="96" height="96" alt="v2"><div class="dim" style="font-size:12px">v2 · bóveda de piezas y órbita</div></div></div></section>
+  <section class="card"><h2>Color</h2><div class="colores">
+    <div class="col"><i style="background:#040D18"></i><div><b>Noche</b>#040D18 · fondo</div></div>
+    <div class="col"><i style="background:#0068FF"></i><div><b>Ion</b>#0068FF · espacio</div></div>
+    <div class="col"><i style="background:#00AEEA"></i><div><b>Cian CUEVA</b>#00AEEA · acento</div></div>
+    <div class="col"><i style="background:#00D8A4"></i><div><b>Menta med</b>#00D8A4 · el punto</div></div>
+    <div class="col"><i style="background:#E8F1FB"></i><div><b>Blanco frío</b>#E8F1FB · texto</div></div>
+    <div class="col"><i style="background:linear-gradient(120deg,#0068FF,#00AEEA 55%,#00D8A4)"></i><div><b>Degradado med</b>ion → cian → menta</div></div>
+  </div><p class="dim" style="font-size:12.5px;margin:12px 0 0">Las fases C01–C09 tienen su color fijo en toda la plataforma (fabricar ion, verificar violeta, almacenar cian, expedir ámbar, recibir naranja, instalar y entregar menta). Las evidencias también: documentado menta, validar ámbar, simulado violeta, concepto gris.</p></section>
+  <section class="card tipo"><h2>Tipografía</h2><div class="muestra">Capital que se libera con evidencia.</div>
+    <p class="muted">Display: <b>Segoe UI Variable Display</b> con tracking −2 %. Texto: <b>Segoe UI Variable Text</b> (en móvil, la del sistema). Datos: <span class="mono">Cascadia Mono</span> para hashes y códigos. Cifras siempre tabulares. Etiquetas en MAYÚSCULAS espaciadas como en CUEVA. Sin fuentes web: todo funciona sin conexión.</p></section>
+  <section class="card"><h2>Icono de la app</h2><div class="iconos"><img src="/marca/icono-app.svg" width="120" height="120" alt="Icono"><img src="/marca/icono-app.svg" width="72" height="72" alt=""><img src="/marca/icono-app.svg" width="40" height="40" alt=""><img src="/favicon.svg" width="20" height="20" alt=""></div></section>
+  <section class="card"><h2>Descargas</h2><div class="descargas">
+    <a class="btn sec peq" href="/marca/space-med-logo.svg" download>Logo (oscuro)</a><a class="btn sec peq" href="/marca/space-med-logo-claro.svg" download>Logo (claro)</a>
+    <a class="btn sec peq" href="/marca/space-med-simbolo.svg" download>Símbolo</a><a class="btn sec peq" href="/marca/space-med-simbolo-linea.svg" download>Símbolo en línea</a>
+    <a class="btn sec peq" href="/marca/space-med-logotipo.svg" download>Logotipo</a><a class="btn sec peq" href="/marca/space-med-logotipo-claro.svg" download>Logotipo (claro)</a><a class="btn sec peq" href="/marca/icono-app.svg" download>Icono app</a><a class="btn sec peq" href="/marca/space-med-simbolo-animado.svg" download>Símbolo animado</a><a class="btn sec peq" href="/marca/space-med-logo-lema.svg" download>Logo con lema</a><a class="btn sec peq" href="/marca/imagen-orbitas.svg" download>Imagen órbitas</a><a class="btn sec peq" href="/marca/og-space-med.svg" download>Imagen para compartir</a></div></section>
+</div>
+<script type="module" src="/marca/marca.js"></script>
+</body>
+</html>

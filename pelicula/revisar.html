@@ -1,0 +1,18 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=Inter:wght@400;500;600;700&display=swap">
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
+<style>body{margin:0;background:#111;color:#ccc;font:12px sans-serif}canvas{display:block}</style></head><body>
+<canvas id="hoja"></canvas><pre id="log"></pre>
+<script src="datos.js"></script><script src="geo.js"></script><script src="geo-p.js"></script><script src="catalogo.js"></script><script src="proyecto.js"></script>
+<script src="guion.js"></script><script src="motor.js"></script><script src="capa.js"></script><script src="vidrio.js"></script><script src="musica.js"></script><script src="pelicula.js"></script>
+<script type="module" src="mundo.js"></script>
+<script>
+const NL = String.fromCharCode(10);
+window.onerror = (m, s, l) => { document.getElementById('log').textContent += 'ERR ' + m + ' @' + s + ':' + l + NL; };
+const q = new URLSearchParams(location.search), ts = (q.get('t') || '1,5').split(',').map(Number), cols = +(q.get('c') || 2), esc = +(q.get('e') || 0.5);
+const off = document.createElement('canvas'); off.width = 1920; off.height = 1080; const oc = off.getContext('2d');
+const hoja = document.getElementById('hoja'), tw = 1920 * esc, th = 1080 * esc; hoja.width = cols * tw; hoja.height = Math.ceil(ts.length / cols) * (th + 16); const hc = hoja.getContext('2d');
+prepararPelicula().then(() => { const log = []; ts.forEach((t, i) => { try { pintarPelicula(oc, t); } catch (e) { log.push(t + ': ' + e.message + ' ' + (e.stack || '').split(NL)[1]); }
+  const x = (i % cols) * tw, y = Math.floor(i / cols) * (th + 16); hc.drawImage(off, x, y + 16, tw, th); hc.fillStyle = '#ff0'; hc.font = '13px sans-serif'; hc.fillText('t=' + t, x + 4, y + 12); });
+  document.getElementById('log').textContent += (log.join(NL) || 'sin errores'); document.title = 'listo'; }).catch((e) => { document.getElementById('log').textContent += 'FALLO ' + e.message + NL + e.stack; document.title = 'listo'; });
+</script></body></html>

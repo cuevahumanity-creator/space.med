@@ -1,0 +1,26 @@
+// Casas y chalets EN VENTA en Idealista (listados públicos, 3-dic-2026), 120–450 m² construidos: comparables para el precio
+// de venta de cada zona (decisión del usuario). [referencia, precio €, m² construidos, obra nueva (1/0), ubicación del anuncio]
+export const ZONAS_COMPARABLES = {
+  'm-28127': [['111862360',1260000,443,0,'Montecillo'],['112881466',849000,210,0,'El Burgo'],['111468458',1300000,394,0,'Club de Golf'],['113084811',1100000,293,0,'El Cantizal'],
+    ['112089064',1160000,295,0,'El Pinar-Punta Galea'],['110854800',865000,369,0,'La Chopera'],['113011332',1270000,321,0,'El Pinar-Punta Galea'],['112528544',930000,263,0,'El Caño-Maracaibo'],
+    ['112671171',895000,334,0,'El Burgo'],['112394187',850000,351,0,'El Caño-Maracaibo'],['111767244',1495000,422,0,'El Cantizal'],['112778762',1250000,425,0,'Marazuela-El Torreón'],['112203788',1260000,443,0,'Montecillo']],
+  'm-28127-1300000347': [['112498873',1195000,241,0,'Monte Rozas'],['111118439',1650000,340,0,'Monte Rozas'],['112836655',930000,316,0,'Calle Pericles, Monte Rozas']],
+  badia: [['111459428',630000,171,0,'Badia Blava'],['110700618',1020000,164,1,"Calle l'Oronella, Maioris"],['109552653',1000000,164,1,"Calle l'Oronella, Maioris"],['109552640',1040000,164,1,"Calle l'Oronella, Maioris"],
+    ['102585538',3100000,281,1,'Voltor 11, Maioris'],['111987662',1600000,320,0,'Calle Algues, Badia Blava'],['112281537',3600000,342,0,'Calle de Churruca, Badia Blava'],['113189617',1095000,336,0,'Badia Blava'],['107156069',1390000,375,0,'Badia Blava']],
+  llucmajor: [['109889692',765000,320,0,'Llucmajor Interior'],['112198196',475000,245,0,'Calle del Nord, Llucmajor'],['113161608',850000,293,0,'Llucmajor Interior'],['104698682',3950000,380,0,'Llucmajor Interior'],
+    ['106987345',530000,195,0,'Camino de Son Puigserver'],['112544924',499000,269,0,'Llucmajor Interior'],['111343537',1100000,280,0,'Llucmajor Interior']],
+  palma: [['110897032',1195000,274,0,'Son Ferriol'],['111678830',1600000,284,0,'Puntiró'],['111818285',1950000,400,0,'Sa Casa Blanca'],['113068280',649000,160,1,'Sant Jordi'],['110264144',1600000,172,0,'Puntiró'],
+    ['113038989',580000,250,0,'Calle de la Civada, Son Ferriol'],['112564181',1200000,264,0,'Son Gual'],['113046696',710000,229,0,'Calle Mediterrani, Sa Casa Blanca'],['113068184',599000,140,1,'Sant Jordi'],
+    ['112989597',575000,215,0,'Son Ferriol'],['103578287',1600000,180,0,'Puntiró'],['112006049',1499000,363,0,'Son Gual'],['112907882',3180000,250,0,'Sa Casa Blanca']],
+  marratxi: [['110180116',848000,170,0,'Pòrtol'],['113178966',649000,171,0,'Sa Cabaneta'],['112943479',550000,130,0,'Son Ramonell'],['113136238',3500000,437,0,'Son Ramonell'],['109817686',830000,205,0,'Sa Cabaneta'],
+    ['109454525',679900,166,0,'Sa Cabaneta'],['110677943',950000,297,0,'Sa Cabana'],['112854314',745000,202,0,'Pòrtol'],['111923504',1695000,369,0,'Pòrtol'],['113205173',1199000,297,0,'Sa Cabaneta'],
+    ['113113262',880000,256,0,'Sa Cabana'],['113191116',1150000,314,0,'Calle Mallorca, Pòrtol'],['111608881',679900,121,1,'Sa Cabaneta'],['112862716',1390000,376,0,'Sa Cabaneta'],['112993516',895000,265,0,'Sa Cabana'],
+    ['112012445',1390000,220,0,'Son Ramonell'],['112663503',779000,179,0,'Sa Cabana'],['113018547',749000,150,0,'Es Garrovers'],['112856503',1449000,406,0,'Pòrtol'],['112597576',739000,190,0,'Sa Cabaneta'],
+    ['112955329',799000,214,0,'Es Garrovers'],['112794761',619000,137,0,'Sa Cabana'],['112645611',520000,135,0,'Son Ramonell'],['113193793',799000,150,0,'Son Ramonell']],
+  campos: [['113187316',1290000,331,0,'Campos'],['111595412',1580000,300,0,'Campos'],['110223669',1125000,212,0,'Campos'],['107077759',2490000,307,0,'Campos'],['111661274',1290000,292,1,'Campos'],
+    ['113205256',2450000,260,0,'Campos'],['110620647',370000,180,0,'Calle de la Llibertat 45'],['113206884',309000,158,0,'Campos'],['109482244',1670000,436,1,'Calle des Ametlers'],['112642311',617000,122,0,'Campos'],
+    ['111823470',1400000,188,0,'Campos'],['112127171',249000,177,0,'Campos'],['110093867',560000,180,0,'Campos'],['108596316',785000,220,0,'Calle des Sol'],['112323155',429000,442,0,'Calle de Mallorca']],
+  santanyi: [['112597672',2995000,403,1,'Cala Llombards'],['111533242',699000,200,0,'Cala Llombards'],['112125338',2480000,282,0,'Santanyí'],['112849989',1600000,265,0,'Es Llombards'],['113050146',2950000,428,0,'Santanyí'],
+    ['111195010',1190000,191,0,'Cala Santanyí'],['112797860',540000,155,0,"Calle de s'Almonia, Es Llombards"],['113236000',725000,196,0,'Santanyí'],['107413609',1490000,180,0,'Cala Santanyí'],['112479466',725000,203,0,"Calle d'en Boira, Cala Santanyí"],
+    ['112384409',1600000,247,0,'Es Llombards'],['111470030',1750000,291,0,'Calle Magallanes, Cala Figuera'],['112968065',959000,165,0,"S'Alquería Blanca"],['112646604',1450000,156,0,"Calle s'Escaleta, Cala Santanyí"],['110540000',989999,171,0,'Cala Figuera']],
+};

@@ -1,0 +1,5 @@
+node_modules/
+*.log
+# secretos que la plataforma genera al arrancar (tokens): nunca al repositorio
+plataforma/datos/laboratorio/secretos.json
+plataforma/datos/secretos/*.local.json

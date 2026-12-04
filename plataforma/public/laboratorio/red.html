@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es" data-tema="noche">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>space.med · Dentro de la red neuronal</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/comun/space.css">
+<link rel="stylesheet" href="/laboratorio/red.css">
+<meta name="sm-canal" content="consola">
+</head>
+<body>
+<header class="rx-cab">
+  <a class="btn fant peq" href="/laboratorio/">← Laboratorio</a>
+  <div><div class="eti">space.med · laboratorio de IAs</div><h1>Dentro de la red neuronal</h1></div>
+  <span class="sp"></span>
+  <label class="dim">Red <select id="selMiembro"></select></label>
+  <label class="dim">Ejemplo <select id="selEjemplo"></select></label>
+  <div class="segm" id="modo"><button data-m="pesos" class="on">Pesos</button><button data-m="flujo">Flujo del ejemplo</button></div>
+  <label class="dim" title="Oculta las conexiones más débiles">Hilos <input type="range" id="umbral" min="0" max="0.9" step="0.02" value="0.18"></label>
+  <button class="btn fant peq" id="bTema">Modo claro</button>
+</header>
+<main class="rx-rejilla">
+  <section class="rx-lienzo" id="contenedor"><canvas id="cv"></canvas>
+    <div class="rx-ayuda dim">Rueda: zoom · arrastrar: mover · doble clic: encuadrar · pasa por una neurona o un hilo para ver sus conexiones · clic: fijar la tarjeta</div></section>
+  <aside class="rx-lado">
+    <div class="card" id="tarjeta"><div class="dim">Pasa el ratón por una neurona o por un hilo.</div></div>
+    <div class="card" id="resumen"></div>
+    <div class="card" id="sensibilidad"></div>
+    <div class="card" id="miembros"></div>
+  </aside>
+</main>
+<script type="module" src="/laboratorio/red.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "aviso": "Clave de DEMOSTRACIÓN del repositorio público (no es la clave real de space.med). Las firmas de este libro se rehicieron con ella para que la copia publicada se pueda verificar.",
+  "privada": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEII4tSu7m7fvGUwc7ZHGXCjLWjy29r7xLsJTSJ9tD75FA\n-----END PRIVATE KEY-----\n",
+  "publica": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAgbJk9+1mwVPe0v/AO2r7ywHuvS69y8krTvM5ST1v4zc=\n-----END PUBLIC KEY-----\n",
+  "creada": "2026-12-04T19:40:04.144Z"
+}

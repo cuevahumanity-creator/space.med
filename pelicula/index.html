@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>space.med · La película</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=Inter:wght@400;500;600;700&display=swap">
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
+<style>
+/*
+VOICE: película de producto, sobria y segura; cada cifra es real o va marcada como simulada.
+IDEA: una sala de proyección: la pantalla manda y los controles se apartan.
+PICTURE: un único mundo 3D continuo (three.js) con una capa de datos 2D encima; banda sonora a 100 BPM sincronizada por compases.
+COLOUR and TYPE: noche #050E1A, menta #00D8A4, ion #3D8BFF (marca space.med); Space Grotesk + Inter.
+LAYOUT: pantalla centrada a todo el ancho posible; debajo, una barra de control con capítulos.
+*/
+:root{color-scheme:dark;--bg:#02060C;--ink:#E8F1FB;--t3:#7F95B0;--menta:#00D8A4;--linea:#1E3A5C;--boton:#0A1626}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:15px/1.4 Inter,"Segoe UI",Arial,sans-serif;overflow:hidden}
+.sala{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:10px}
+.pantalla{position:relative;width:min(100%,calc((100vh - 86px)*16/9));aspect-ratio:16/9;background:#040A16;border-radius:10px;overflow:hidden;box-shadow:0 30px 90px rgba(0,0,0,.6)}
+canvas{display:block;width:100%;height:100%}
+.portada{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:radial-gradient(ellipse at 50% 40%,rgba(0,216,164,.14),rgba(3,8,18,.94) 62%);cursor:pointer;transition:opacity .5s}
+.portada.fuera{opacity:0;pointer-events:none}
+.portada h1{margin:0;font:700 clamp(28px,5vw,64px)/1 "Space Grotesk",Arial,sans-serif;letter-spacing:-.02em}
+.portada h1 b{color:var(--menta)}
+.portada p{margin:0;color:var(--t3);font-size:clamp(13px,1.6vw,19px);text-align:center;max-width:80%}
+.play{display:flex;align-items:center;gap:12px;padding:14px 28px;border-radius:999px;border:0;background:var(--menta);color:#04131A;font:700 clamp(15px,1.7vw,20px) "Space Grotesk",Arial,sans-serif;cursor:pointer}
+.cargando{color:var(--t3);font-size:13px}
+.ctl{width:min(100%,calc((100vh - 86px)*16/9));display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ctl button,.ctl select{height:40px;min-width:40px;border-radius:10px;border:1px solid var(--linea);background:var(--boton);color:var(--ink);font:600 14px Inter,Arial,sans-serif;cursor:pointer;padding:0 12px}
+.ctl button:focus-visible,.ctl select:focus-visible,.play:focus-visible,.barra:focus-visible{outline:3px solid #3D8BFF;outline-offset:2px}
+.barra{position:relative;flex:1 1 240px;height:40px;cursor:pointer;display:flex;align-items:center}
+.barra .riel{position:absolute;left:0;right:0;height:6px;border-radius:6px;background:var(--linea)}
+.barra .lleno{position:absolute;left:0;height:6px;border-radius:6px;background:linear-gradient(90deg,#3D8BFF,#00D8A4)}
+.barra .marca{position:absolute;top:13px;width:2px;height:14px;background:var(--t3)}
+.tiempo{color:var(--t3);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.ctl select{display:none}}
+</style>
+</head>
+<body>
+<div class="sala">
+  <div class="pantalla" id="pantalla">
+    <canvas id="lienzo" width="1920" height="1080" aria-label="Película de presentación de space.med"></canvas>
+    <div class="portada" id="portada" role="button" tabindex="0" aria-label="Ver la película">
+      <h1>space<b>.</b>med</h1>
+      <p>Un solo plano, de principio a fin, siguiendo un proyecto real: del déficit de vivienda al suelo en venta, la parcela verificada, el generador CUEVA, la red neuronal, el consejo de IAs, la plataforma en vivo, el dinero y el libro.</p>
+      <button class="play" id="play" type="button">▶ Ver la película · <span id="dur">3 min</span></button>
+      <span class="cargando" id="cargando">Preparando…</span>
+    </div>
+  </div>
+  <div class="ctl">
+    <button id="pp" type="button" aria-label="Reproducir">▶</button>
+    <button id="son" type="button" aria-pressed="true">Sonido sí</button>
+    <div class="barra" id="barra" role="slider" aria-label="Progreso" tabindex="0"><div class="riel"></div><div class="lleno" id="lleno"></div></div>
+    <span class="tiempo" id="tiempo">0:00</span>
+    <select id="caps" aria-label="Capítulos"></select>
+    <button id="pc" type="button" aria-label="Pantalla completa">⛶</button>
+  </div>
+</div>
+<script src="datos.js"></script>
+<script src="geo.js"></script>
+<script src="geo-p.js"></script>
+<script src="catalogo.js"></script>
+<script src="proyecto.js"></script>
+<script src="guion.js"></script>
+<script src="motor.js"></script>
+<script src="capa.js"></script><script src="vidrio.js"></script>
+<script src="musica.js"></script>
+<script src="pelicula.js"></script>
+<script type="module" src="mundo.js"></script>
+<script>
+{
+const G = GUION, DUR = G.DUR, cv = document.getElementById('lienzo'), ctx = cv.getContext('2d');
+const $ = (id) => document.getElementById(id), mmss = (v) => `${Math.floor(v / 60)}:${String(Math.floor(v % 60)).padStart(2, '0')}`;
+$('dur').textContent = mmss(DUR);
+const NOMBRES = { intro: 'Apertura', problema: 'El problema', mapa: 'Suelo real en venta', santlluc: 'Verificación de la parcela', pizarro: 'El generador CUEVA', cerebro: 'Red neuronal y Monte Carlo', consejo: 'El consejo de IAs', persona: 'Decisión humana', plataforma: 'La plataforma y la app', dinero: 'Puente de fondos y negocio', libro: 'Libro auditado', cierre: 'Cierre' };
+const ESCENAS = Object.keys(G.S).map((id) => ({ id, ini: G.t(G.S[id][0]) }));
+ESCENAS.forEach((e) => { const o = document.createElement('option'); o.value = e.ini; o.textContent = `${mmss(e.ini)} · ${NOMBRES[e.id] || e.id}`; $('caps').appendChild(o);
+  const m = document.createElement('div'); m.className = 'marca'; m.style.left = (e.ini / DUR * 100) + '%'; $('barra').appendChild(m); });
+const listo = prepararPelicula().then(() => { $('cargando').textContent = ''; });
+// reloj y sonido
+let t = 0, jugando = false, ac = null, mezcla = null, fuentes = [], sonido = true, ancla = 0, base = 0;
+const ahora = () => (ac && sonido ? ac.currentTime : performance.now() / 1000);
+function pararSonido() { for (const f of fuentes) { try { f.stop(); } catch (e) {} } fuentes = []; }
+function arrancarSonido() { if (!sonido) return; try { if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); mezcla = MUSICA.crearMezcla(ac, ac.destination); }
+  if (ac.state === 'suspended') ac.resume(); pararSonido(); fuentes = MUSICA.sonar(ac, mezcla, t, ac.currentTime + 0.05); } catch (e) { ac = null; } }
+function jugar() { if (t >= DUR - 0.05) t = 0; jugando = true; arrancarSonido(); ancla = ahora(); base = t; $('pp').textContent = '❚❚'; $('pp').setAttribute('aria-label', 'Pausa'); requestAnimationFrame(bucle); }
+function pausar() { jugando = false; pararSonido(); $('pp').textContent = '▶'; $('pp').setAttribute('aria-label', 'Reproducir'); }
+function ir(v) { t = Math.max(0, Math.min(DUR - 0.01, v)); if (jugando) { arrancarSonido(); ancla = ahora(); base = t; } pintar(); }
+function pintar() { pintarPelicula(ctx, t); $('lleno').style.width = (t / DUR * 100) + '%'; $('tiempo').textContent = `${mmss(t)} / ${mmss(DUR)}`;
+  let k = 0; ESCENAS.forEach((e, i) => { if (t >= e.ini) k = i; }); if ($('caps').selectedIndex !== k) $('caps').selectedIndex = k; }
+function bucle() { if (!jugando) return; t = base + (ahora() - ancla); if (t >= DUR) { t = DUR - 0.01; pintar(); pausar(); return; } pintar(); requestAnimationFrame(bucle); }
+const empezar = () => listo.then(() => { $('portada').classList.add('fuera'); t = 0; jugar(); });
+$('portada').addEventListener('click', empezar);
+$('portada').addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); empezar(); } });
+$('pp').addEventListener('click', () => listo.then(() => { $('portada').classList.add('fuera'); jugando ? pausar() : jugar(); }));
+$('son').addEventListener('click', (e) => { sonido = !sonido; e.currentTarget.textContent = sonido ? 'Sonido sí' : 'Sonido no'; e.currentTarget.setAttribute('aria-pressed', sonido);
+  if (jugando) { base = t; if (sonido) { arrancarSonido(); } else pararSonido(); ancla = ahora(); } });
+$('barra').addEventListener('click', (e) => { const b = $('barra').getBoundingClientRect(); ir((e.clientX - b.left) / b.width * DUR); });
+$('caps').addEventListener('change', (e) => ir(+e.target.value + 0.01));
+$('pc').addEventListener('click', () => { const el = $('pantalla'); try { (document.fullscreenElement ? document.exitFullscreen() : el.requestFullscreen()).catch(() => {}); } catch (e) {} });
+document.addEventListener('keydown', (e) => { if (e.target.tagName === 'SELECT') return;
+  if (e.key === ' ' && $('portada').classList.contains('fuera')) { e.preventDefault(); jugando ? pausar() : jugar(); }
+  if (e.key === 'ArrowRight') ir(t + 5); if (e.key === 'ArrowLeft') ir(t - 5);
+  if (e.key === 'l' || e.key === 'L') { const n = ESCENAS.find((s) => s.ini > t + 0.1); ir(n ? n.ini + 0.01 : DUR); }
+  if (e.key === 'j' || e.key === 'J') { const p = [...ESCENAS].reverse().find((s) => s.ini < t - 1); ir(p ? p.ini + 0.01 : 0); } });
+listo.then(() => { t = 0; pintar(); });
+window.__ir = (v) => { ir(v); }; // para revisar fotogramas
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=Inter:wght@400;500;600;700&display=swap"></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script src="https://cdn.jsdelivr.net/npm/mp4-muxer@5.1.3/build/mp4-muxer.js"></script>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
+<script src="datos.js"></script><script src="geo.js"></script><script src="geo-p.js"></script><script src="catalogo.js"></script><script src="proyecto.js"></script>
+<script src="guion.js"></script><script src="motor.js"></script><script src="capa.js"></script><script src="vidrio.js"></script><script src="musica.js"></script><script src="pelicula.js"></script><script type="module" src="mundo.js"></script>
+<script>
+const log = (m) => fetch('/progreso?m=' + encodeURIComponent(m)).catch(() => {});
+window.onerror = (m, s, l) => log('ERROR ' + m + ' @' + l);
+(async () => {
+  try {
+  const DUR = GUION.DUR, FPS = 30, N = Math.ceil(DUR * FPS), Wd = 1920, Hd = 1080;
+  await prepararPelicula(); await document.fonts.ready;
+  log('fuentes y recursos listos; fotogramas ' + N);
+  // vídeo
+  let vcfg = null;
+  for (const codec of ['avc1.640028', 'avc1.4D0028', 'avc1.42E028']) for (const hw of ['prefer-hardware', 'prefer-software', 'no-preference']) {
+    const c = { codec, width: Wd, height: Hd, bitrate: 4_200_000, framerate: FPS, hardwareAcceleration: hw, avc: { format: 'avc' } };
+    try { if ((await VideoEncoder.isConfigSupported(c)).supported) { vcfg = c; break; } } catch (e) {} if (vcfg) break; }
+  if (!vcfg) { log('ERROR sin codificador H.264'); return; }
+  // audio
+  const SR = 48000; let acfg = null, acodec = null;
+  for (const [codec, mux] of [['mp4a.40.2', 'aac'], ['opus', 'opus']]) { const c = { codec, sampleRate: SR, numberOfChannels: 2, bitrate: 192000 }; try { if ((await AudioEncoder.isConfigSupported(c)).supported) { acfg = c; acodec = mux; break; } } catch (e) {} }
+  log('vídeo ' + vcfg.codec + ' ' + vcfg.hardwareAcceleration + ' · audio ' + (acodec || 'ninguno'));
+  const muxer = new Mp4Muxer.Muxer({ target: new Mp4Muxer.ArrayBufferTarget(), video: { codec: 'avc', width: Wd, height: Hd, frameRate: FPS }, ...(acfg ? { audio: { codec: acodec, sampleRate: SR, numberOfChannels: 2 } } : {}), fastStart: 'in-memory' });
+  if (acfg) {
+    const off = new OfflineAudioContext(2, Math.ceil(SR * (DUR + 0.5)), SR), mz = MUSICA.crearMezcla(off, off.destination); MUSICA.sonar(off, mz, 0, 0);
+    const buf = await off.startRendering(); log('audio renderizado ' + buf.duration.toFixed(1) + ' s');
+    const ae = new AudioEncoder({ output: (ch, meta) => muxer.addAudioChunk(ch, meta), error: (e) => log('ERROR audio ' + e.message) }); ae.configure(acfg);
+    const L = buf.getChannelData(0), R = buf.getChannelData(1), F = 1024;
+    for (let i = 0; i < buf.length; i += F) { const n = Math.min(F, buf.length - i), d = new Float32Array(n * 2); d.set(L.subarray(i, i + n), 0); d.set(R.subarray(i, i + n), n);
+      ae.encode(new AudioData({ format: 'f32-planar', sampleRate: SR, numberOfFrames: n, numberOfChannels: 2, timestamp: Math.round(i / SR * 1e6), data: d })); }
+    await ae.flush(); log('audio codificado');
+  }
+  const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+  const ve = new VideoEncoder({ output: (ch, meta) => muxer.addVideoChunk(ch, meta), error: (e) => log('ERROR vídeo ' + e.message) }); ve.configure(vcfg);
+  const t0 = performance.now();
+  for (let i = 0; i < N; i++) {
+    pintarPelicula(ctx, i / FPS);
+    const bm = await createImageBitmap(cv); const fr = new VideoFrame(bm, { timestamp: Math.round(i * 1e6 / FPS), duration: Math.round(1e6 / FPS) }); ve.encode(fr, { keyFrame: i % 60 === 0 }); fr.close(); bm.close();
+    while (ve.encodeQueueSize > 6) await new Promise((r) => setTimeout(r, 4));
+    if (i % 300 === 0) log(`fotograma ${i}/${N} · ${((performance.now() - t0) / 1000).toFixed(0)} s`);
+  }
+  await ve.flush(); muxer.finalize(); const out = muxer.target.buffer; log('mp4 listo ' + (out.byteLength / 1e6).toFixed(1) + ' MB');
+  await fetch('/guardar', { method: 'POST', body: out });
+  } catch (e) { log('ERROR ' + e.message + ' ' + (e.stack || '').split('\n')[1]); }
+})();
+</script></body></html>

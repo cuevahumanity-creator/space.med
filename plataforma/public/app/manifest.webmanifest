@@ -1,0 +1,16 @@
+{
+  "name": "space.med · Inversión CUEVA",
+  "short_name": "space.med",
+  "description": "Invierte en promociones industrializadas CUEVA, completas o por tramos, y mira tu capital convertirse en piezas.",
+  "start_url": "/app/#/inicio",
+  "scope": "/app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#040d18",
+  "theme_color": "#040d18",
+  "lang": "es",
+  "icons": [
+    { "src": "/marca/icono-app.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "/marca/space-med-simbolo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

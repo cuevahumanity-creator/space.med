@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es" data-tema="noche">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>space.med</title>
+<meta name="description" content="space.med · la sociedad de inversión del modelo CUEVA: capital que se libera con evidencia.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/comun/space.css">
+<style>
+  body { min-height: 100vh; background: linear-gradient(180deg, rgba(4,13,24,.35), var(--bg) 760px), url(/marca/imagen-orbitas.svg) top center/1600px auto no-repeat, var(--bg); }
+  [data-tema="dia"] body { background: var(--fondo); }
+  .labs { display: grid; grid-template-columns: 1.1fr 2fr; gap: 20px; align-items: center; padding: 24px; border-radius: 26px; background: linear-gradient(135deg, rgba(240,164,0,.12), rgba(0,174,234,.08)); border-color: rgba(240,164,0,.35); }
+  .labs .chips a { font-size: 12.5px; }
+  @media (max-width: 900px) { .labs { grid-template-columns: 1fr; } }
+  .entrada { max-width: 1180px; margin: 0 auto; padding: 36px 24px 48px; display: grid; gap: 40px; }
+  .top { display: flex; align-items: center; gap: 14px; }
+  .top img { height: 40px; }
+  .heroe { display: grid; grid-template-columns: 1.1fr .9fr; gap: 30px; align-items: center; }
+  .heroe h1 { font-size: clamp(36px, 5.4vw, 64px); line-height: 1.02; font-weight: 760; letter-spacing: -.035em; }
+  .heroe p { font-size: 17px; color: var(--t2); max-width: 560px; }
+  .lienzo { display: grid; place-items: center; min-height: 360px; border-radius: 32px; background: radial-gradient(90% 80% at 50% 90%, rgba(0,174,234,.16), transparent 65%); position: relative; }
+  .lienzo .etq { position: absolute; bottom: 16px; left: 0; right: 0; text-align: center; font-size: 12px; color: var(--t3); }
+  .lienzo .etq b { color: var(--t); }
+  .puertas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .puerta { display: grid; gap: 10px; padding: 22px; border-radius: 24px; color: var(--t); transition: transform .15s, border-color .15s; }
+  .puerta:hover { transform: translateY(-3px); border-color: var(--acc); }
+  .puerta .ic { width: 28px; height: 28px; color: var(--acc); }
+  .puerta h3 { font-size: 20px; } .puerta p { margin: 0; color: var(--t2); font-size: 13.5px; }
+  .puerta .ir { color: var(--acc); font-weight: 700; font-size: 13px; display: flex; align-items: center; gap: 6px; margin-top: 4px; }
+  .puerta.app { background: linear-gradient(140deg, rgba(0,104,255,.28), rgba(0,174,234,.14) 55%, rgba(0,216,164,.16)); border-color: rgba(0,174,234,.4); }
+  .pasos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .paso { padding: 18px; border-radius: 20px; }
+  .paso b { display: block; font-size: 15px; margin: 6px 0 4px; } .paso span { color: var(--t2); font-size: 13px; }
+  .paso .n { font-family: "Cascadia Mono", ui-monospace, monospace; color: var(--acc); font-size: 12px; }
+  .pie { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; color: var(--t3); font-size: 12px; border-top: 1px solid var(--line); padding-top: 18px; }
+  @media (max-width: 900px) { .heroe, .puertas, .pasos { grid-template-columns: 1fr; } .lienzo { min-height: 280px; } }
+</style>
+</head>
+<body>
+<div class="entrada">
+  <div class="top"><img src="/marca/space-med-logo.svg" alt="space.med"><span class="sp"></span><span class="pill amber">desarrollo · sin contraseñas</span><span class="vivo" id="vivo">libro</span></div>
+  <section class="heroe">
+    <div>
+      <div class="eti">Sociedad de inversión · modelo CUEVA</div>
+      <h1 style="margin:12px 0 16px">Capital que se libera <span class="grad">con evidencia.</span></h1>
+      <p>Promociones diseñadas en la Galaxia EDRO, fabricadas pieza a pieza, expedidas, montadas y entregadas con el modelo CUEVA. Invierte en la promoción completa o solo en el tramo que quieras —suelo, fabricación, logística, montaje— y mira cada euro convertirse en piezas con identidad.</p>
+    </div>
+    <div class="lienzo"><div id="casa"></div><div class="etq">Casa <b class="mono">CG·0782·04300</b> · <span id="fase">plano</span></div></div>
+  </section>
+  <section class="puertas">
+    <a class="card puerta" href="/consola/?perfil=direccion"><svg class="ic" viewBox="0 0 24 24"><path d="M3 13h8V3H3zM13 21h8V11h-8zM3 21h8v-6H3zM13 9h8V3h-8z"/></svg><h3>Consola de dirección</h3><p>Monitoriza todo: promociones, fábrica en vivo, inversores, órdenes, custodia, cumplimiento y el libro mayor. Aprueba las liberaciones.</p><span class="ir">Entrar sin contraseña →</span></a>
+    <a class="card puerta" href="/consola/?perfil=auditor"><svg class="ic" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5v-17zM4 21.5A2.5 2.5 0 0 1 6.5 19H20M8 7h8M8 11h6"/></svg><h3>Auditoría externa</h3><p>Solo lectura. Verifica la cadena completa del libro, los sellos de Merkle y cada asiento en tu propio navegador.</p><span class="ir">Entrar como auditor →</span></a>
+    <a class="card puerta app" href="/app/"><svg class="ic" viewBox="0 0 24 24"><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM4.9 19.1C1.5 15.7 3.4 8.3 9.1 4.6M19.1 4.9c3.4 3.4 1.5 10.8-4.2 14.5M2 12h1M21 12h1"/></svg><h3>App del inversor</h3><p>Laura Ferrer, inversora de demostración. Cartera, promociones, invertir por tramos, billetera Ethereum y comprobantes verificables. Instálala en el móvil.</p><span class="ir">Abrir la app →</span></a>
+  </section>
+  <section class="pasos">
+    <div class="card paso"><span class="n">01 · C01</span><b>Diseño en la Galaxia</b><span>Cada promoción es una casa EDRO con genoma, superficie, coste y energía del motor CUEVA.</span></div>
+    <div class="card paso"><span class="n">02 · tramos</span><b>Completa o por segmentos</b><span>Suelo, diseño, fabricación, logística, montaje, entrega o renta: cada tramo con su retorno, plazo y garantía.</span></div>
+    <div class="card paso"><span class="n">03 · C02 → C08</span><b>Custodia y liberación</b><span>El dinero espera en custodia. Se libera cuando las piezas lo demuestran y una persona lo aprueba.</span></div>
+    <div class="card paso"><span class="n">04 · libro</span><b>Todo verificable</b><span>Cada hecho es un asiento firmado, encadenado y sellado con Merkle que el inversor comprueba en su móvil.</span></div>
+  </section>
+  <section class="card labs"><div><div class="fila"><h2 style="font-size:26px">space.med Labs</h2><span class="beta">beta</span></div><p class="muted" style="margin:8px 0 0">Negocios que nacen de las promociones y que proponen los propios inversores: la dirección los revisa y cada paso queda en el libro.</p></div>
+    <div class="chips"><a class="chip" href="/app/#/labs/m/club-alquiler">Clubes de explotación en alquiler</a><a class="chip" href="/app/#/labs/m/hipoteca">Hipotecas para compradores</a><a class="chip" href="/app/#/labs/m/opcion-compra">Alquiler con opción a compra</a><a class="chip" href="/app/#/labs/m/valor">Cartera Viva · mantener el valor</a><a class="chip" href="/app/#/labs/secundario">Mercado secundario</a><a class="chip" href="/app/#/labs/m/circular">Reserva circular de piezas</a><a class="chip" href="/app/#/labs/hipoteca">Simula tu hipoteca</a></div></section>
+  <div class="pie"><a href="/marca/">Marca space.med</a><span>·</span><span id="salud">…</span><span class="sp"></span><span>Cifras de la demostración: <span class="ev simulado">sim</span> · las hipótesis van marcadas <span class="ev concepto">concepto</span></span></div>
+</div>
+<script type="module" src="/entrada.js"></script>
+</body>
+</html>

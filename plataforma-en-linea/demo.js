@@ -33,5 +33,6 @@
     css.textContent = '#sm-demo{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:2147483000;background:rgba(6,18,34,.92);color:#DCE8F6;border:1px solid rgba(0,216,164,.45);border-radius:999px;padding:7px 16px;font:600 12.5px/1.3 Inter,system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.35);pointer-events:none;white-space:nowrap;max-width:94vw;overflow:hidden;text-overflow:ellipsis}#sm-demo b{color:#00D8A4}#sm-demo.sm-demo-pulso{border-color:#F0B429;color:#FFE3A3}';
     aviso = document.createElement('div'); aviso.id = 'sm-demo'; aviso.innerHTML = '<b>Versión en línea</b> · solo lectura · datos de demostración del 4-dic-2026 · dinero simulado';
     document.head.append(css); document.body.append(aviso); };
-  if (document.body) poner(); else document.addEventListener('DOMContentLoaded', poner);
+  const enMarco = (() => { try { return window.self !== window.top; } catch { return true; } })(); // dentro del teléfono de la vista móvil: un solo aviso, el de fuera
+  if (!enMarco) { if (document.body) poner(); else document.addEventListener('DOMContentLoaded', poner); }
 })();

@@ -7,30 +7,28 @@
 <link rel="icon" href="plataforma/public/marca/space-med-simbolo.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
 <style>
-  :root { --f: #040B16; --f2: #0B1C33; --t: #EEF4FB; --t2: #A9BED6; --t3: #6F87A6; --m: #00D8A4; --i: #4D95FF; --l: rgba(160, 200, 245, .16); }
+  :root { --f: #F6F8FB; --t: #0B1B2E; --t2: #3F5670; --t3: #6F829A; --m: #08926F; --l: #DCE4EE; }
   * { box-sizing: border-box }
-  body { margin: 0; background: radial-gradient(1200px 700px at 80% -10%, #0F2D52 0%, transparent 60%), radial-gradient(900px 600px at 0% 110%, #062A2A 0%, transparent 55%), var(--f); color: var(--t); font: 17px/1.55 Inter, Arial, sans-serif; min-height: 100vh }
+  body { margin: 0; background: radial-gradient(1100px 600px at 85% -10%, #E3EEFB 0%, transparent 60%), radial-gradient(900px 560px at 0% 110%, #E2F4EE 0%, transparent 55%), var(--f); color: var(--t); font: 17px/1.55 Inter, Arial, sans-serif; min-height: 100vh }
   main { max-width: 1120px; margin: 0 auto; padding: 56px 28px 80px }
   header img { height: 44px }
-  h1 { font: 700 54px/1.06 'Space Grotesk', Arial, sans-serif; margin: 42px 0 14px; letter-spacing: -.01em; max-width: 860px }
+  h1 { font: 700 54px/1.06 'Space Grotesk', Arial, sans-serif; margin: 42px 0 14px; letter-spacing: -.01em; max-width: 860px; color: #081627 }
   .lead { color: var(--t2); font-size: 20px; max-width: 760px; margin: 0 }
   .rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 44px }
-  .t { background: linear-gradient(160deg, rgba(70, 115, 190, .22), rgba(10, 28, 55, .7)); border: 1px solid var(--l); border-radius: 20px; padding: 26px 26px 24px; display: flex; flex-direction: column; gap: 10px }
-  .t h2 { font: 700 24px 'Space Grotesk', Arial, sans-serif; margin: 0 }
+  .t { background: #FFFFFF; border: 1px solid var(--l); border-radius: 20px; padding: 26px 26px 24px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 10px 30px rgba(16, 40, 70, .07) }
+  .t h2 { font: 700 24px 'Space Grotesk', Arial, sans-serif; margin: 0; color: #081627 }
   .t p { margin: 0; color: var(--t2); font-size: 15.5px }
   .ceja { font: 700 13px 'Space Grotesk', Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--m) }
   .botones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 10px }
-  a.b { display: inline-block; text-decoration: none; font-weight: 600; font-size: 15px; padding: 10px 16px; border-radius: 999px; background: var(--m); color: #04131A }
-  a.b.s { background: transparent; color: var(--t); border: 1px solid var(--l) }
-  code { font: 14px ui-monospace, Consolas, monospace; background: rgba(0, 0, 0, .35); border: 1px solid var(--l); padding: 2px 7px; border-radius: 7px; color: #CFE6FF }
-  pre { margin: 6px 0 0; background: rgba(0, 0, 0, .4); border: 1px solid var(--l); border-radius: 12px; padding: 14px 16px; overflow: auto; font: 14px/1.5 ui-monospace, Consolas, monospace; color: #CFE6FF }
+  a.b { display: inline-block; text-decoration: none; font-weight: 600; font-size: 15px; padding: 10px 16px; border-radius: 999px; background: var(--m); color: #FFFFFF }
+  a.b.s { background: #FFFFFF; color: var(--t); border: 1px solid #C9D6E4 }
   .nota { margin-top: 44px; color: var(--t3); font-size: 14px; max-width: 900px }
-  video { width: 100%; border-radius: 14px; border: 1px solid var(--l); background: #000; margin-top: 6px }
+  video { width: 100%; border-radius: 14px; border: 1px solid var(--l); background: #0B1B2E; margin-top: 6px }
 </style>
 </head>
 <body>
 <main>
-  <header><img src="plataforma/public/marca/space-med-logo.svg" alt="space.med"></header>
+  <header><img src="plataforma/public/marca/space-med-logo-claro.svg" alt="space.med"></header>
   <h1>Del solar real a la vivienda terminada, con cada cifra demostrada.</h1>
   <p class="lead">Material para analizar space.med: la película, la plataforma (consola de dirección y laboratorio de IAs) y la app del inversor.</p>
 
@@ -58,18 +56,6 @@
       <h2>PWA con entrada por billetera</h2>
       <p>Operaciones, interés no vinculante, mercado secundario por tramos y verificación del libro en el propio móvil. Dinero simulado.</p>
       <div class="botones"><a class="b" href="plataforma-en-linea/app/">Abrir la app</a><a class="b s" href="https://github.com/cuevahumanity-creator/space.med/tree/main/plataforma/public/app">Código</a><a class="b s" href="https://github.com/cuevahumanity-creator/space.med/blob/main/plataforma/docs/B-app.md">Documentación</a></div>
-    </section>
-    <section class="t" style="grid-column: 1 / -1">
-      <span class="ceja">En línea y en local</span>
-      <h2>Los botones abren la plataforma en línea, sin instalar nada</h2>
-      <p>La versión en línea es de <b>solo lectura</b>: muestra las respuestas reales de la plataforma grabadas el 4-dic-2026 recorriendo la consola, la app y el laboratorio (las acciones no se guardan y no hay tiempo real). Para usarla completa, con su motor y sus agentes en marcha, se ejecuta en local con Node 20 o superior:</p>
-<pre>git clone https://github.com/cuevahumanity-creator/space.med
-cd space.med/plataforma
-npm run dev
-# consola     http://127.0.0.1:8121/consola/
-# app         http://127.0.0.1:8121/app/
-# laboratorio http://127.0.0.1:8121/laboratorio/</pre>
-      <p>El modo desarrollo entra sin contraseña (perfil de dirección, de auditor o de inversora de demostración).</p>
     </section>
   </div>
   <p class="nota">Dinero, compromisos y rentabilidades son simulados: nada está abierto a inversión. Las claves de firma de este repositorio son de demostración; la clave real del libro no se publica. El motor del generador de viviendas CUEVA no se incluye: el laboratorio usa su catálogo ya calculado.</p>

@@ -1,0 +1,47 @@
+/* space.med · app · conmutador «Vista móvil / Vista escritorio» y escenario con el teléfono (sesión B). */
+
+/* botón de la cabecera: en la web de escritorio («Vista móvil») y dentro del teléfono («Escritorio») */
+.vista-btn { display: none; align-items: center; gap: 6px; height: 36px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--line2); background: var(--s2); color: var(--t2); font: inherit; font-size: 12.5px; font-weight: 650; cursor: pointer; white-space: nowrap; }
+.vista-btn:hover { color: var(--t); border-color: var(--acc); }
+.vista-btn .ic { width: 16px; height: 16px; color: var(--acc); }
+@media (min-width: 1000px) { .vista-btn { display: inline-flex; } }
+html.en-marco .vista-btn { display: inline-flex; padding: 0 9px; font-size: 11.5px; }
+html.en-marco .sup .sup-t { min-width: 0; }
+html.en-marco .sup .sup-n { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 110px; }
+html.en-marco .sup .eti { display: none; }
+/* dentro del teléfono no hay barra lateral aunque el marco sea ancho (412 px es móvil igualmente) */
+html.en-marco .lateral { display: none !important; }
+#latVista { margin-top: 2px; }
+
+/* —— escenario: la ventana del ordenador enseña un teléfono con la app dentro —— */
+body.modo-marco { overflow: hidden; }
+body.modo-marco .marco { display: none; }
+.escenario { position: fixed; inset: 0; display: grid; grid-template-rows: auto 1fr; background:
+  radial-gradient(900px 600px at 50% -10%, rgba(0,104,255,.24), transparent 60%), radial-gradient(800px 500px at 50% 115%, rgba(0,216,164,.14), transparent 60%), #02070f; }
+[data-tema="dia"] .escenario { background: radial-gradient(900px 600px at 50% -10%, rgba(0,104,255,.14), transparent 60%), #dfe6ef; }
+.esc-barra { display: flex; align-items: center; gap: 12px; padding: 12px 20px; border-bottom: 1px solid var(--line); background: rgba(4,13,24,.6); backdrop-filter: blur(12px); flex-wrap: wrap; }
+[data-tema="dia"] .esc-barra { background: rgba(255,255,255,.7); }
+.esc-marca { display: flex; align-items: center; gap: 10px; color: var(--t); }
+.esc-marca img { width: 30px; height: 30px; }
+.esc-marca span { display: grid; line-height: 1.15; } .esc-marca b { font-size: 14px; } .esc-marca i { font-style: normal; font-size: 11px; color: var(--t3); text-transform: uppercase; letter-spacing: .14em; }
+.esc-disp { display: flex; align-items: center; gap: 8px; font-size: 12px; }
+.esc-disp select { width: auto; min-height: 32px; padding: 5px 10px; font-size: 12.5px; }
+.esc-barra .btn .ic, .conmutador .ic { width: 16px; height: 16px; }
+.conmutador { display: inline-flex; padding: 3px; border-radius: 12px; background: var(--s2); border: 1px solid var(--line2); }
+.conmutador button { display: inline-flex; align-items: center; gap: 6px; border: 0; background: none; color: var(--t2); font: inherit; font-size: 12.5px; font-weight: 650; padding: 6px 12px; border-radius: 9px; cursor: pointer; }
+.conmutador button.on { background: var(--med); color: #021220; }
+.conmutador button:not(.on):hover { color: var(--t); background: var(--s3); }
+.esc-centro { position: relative; display: grid; justify-items: center; align-content: center; padding: 18px 20px; overflow: auto; }
+.esc-caja { position: relative; }
+.esc-escala { position: absolute; top: 0; left: 0; transform-origin: 0 0; }
+.esc-telefono { position: relative; width: calc(var(--w) + 28px); height: calc(var(--h) + 28px); padding: 14px; border-radius: 56px; background: linear-gradient(145deg, #1a2a3f, #070f1a 60%);
+  box-shadow: 0 0 0 1px rgba(120,170,230,.25), 0 0 0 3px #050b14, 0 40px 120px rgba(0,0,0,.6), inset 0 0 0 1px rgba(255,255,255,.06); }
+.esc-telefono iframe { display: block; width: var(--w); height: var(--h); border: 0; border-radius: 44px; background: var(--bg); }
+.esc-isla { position: absolute; top: 24px; left: 50%; transform: translateX(-50%); width: 110px; height: 30px; border-radius: 20px; background: #000; z-index: 2; pointer-events: none; opacity: .92; }
+.esc-nota { position: absolute; right: 24px; bottom: 22px; max-width: 300px; font-size: 12px; color: var(--t2); background: var(--s1); border: 1px solid var(--line); border-radius: 16px; padding: 12px 14px; backdrop-filter: blur(10px); }
+.esc-nota .mono { font-size: 11.5px; word-break: break-all; }
+@media (max-width: 1100px) { .esc-nota { display: none; } }
+/* dentro del marco no hay env(safe-area-inset-top): se deja el hueco de la isla como en el teléfono */
+html.en-marco .sup { padding-top: 46px; }
+html.en-marco .splash { padding-top: 30px; }
+html.en-marco .entrada { margin-top: 52px; }

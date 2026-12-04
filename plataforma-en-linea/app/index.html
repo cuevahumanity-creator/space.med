@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es" data-tema="noche">
+<head>
+<script src="/space.med/plataforma-en-linea/demo.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="sm-canal" content="app">
+<meta name="theme-color" content="#040d18">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>space.med · inversor</title>
+<link rel="icon" href="/space.med/plataforma-en-linea/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/space.med/plataforma-en-linea/marca/icono-app.svg">
+<link rel="manifest" href="/space.med/plataforma-en-linea/app/manifest.webmanifest">
+<link rel="stylesheet" href="/space.med/plataforma-en-linea/comun/space.css">
+<link rel="stylesheet" href="/space.med/plataforma-en-linea/app/app.css">
+<link rel="stylesheet" href="/space.med/plataforma-en-linea/app/app-web.css">
+<link rel="stylesheet" href="/space.med/plataforma-en-linea/app/app-vista.css">
+</head>
+<body>
+<div class="marco">
+  <aside class="lateral" id="lateral" aria-label="Navegación">
+    <a class="lat-marca" href="#/inicio"><img src="/space.med/plataforma-en-linea/marca/space-med-simbolo.svg" alt=""><img src="/space.med/plataforma-en-linea/marca/space-med-logotipo.svg" alt="space.med" class="lat-logo"></a>
+    <nav class="lat-nav" id="latNav">
+      <div class="lat-g">Tu dinero</div>
+      <a href="#/inicio" data-t="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-6h4v6"/></svg><span>Inicio</span></a>
+      <a href="#/cuenta" data-t="cuenta"><svg class="ic" viewBox="0 0 24 24"><path d="M2 7h20v12H2zM2 11h20M6 15h4"/></svg><span>Cuenta</span></a>
+      <a href="#/cartera" data-t="cartera"><svg class="ic" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5"/></svg><span>Cartera</span></a>
+      <a href="#/huchas" data-t="huchas"><svg class="ic" viewBox="0 0 24 24"><path d="M19 11a7 6 0 1 1-13.6-2L4 6l3.2.6A8 8 0 0 1 12 5c4 0 7 2.7 7 6zM16 10h.01M2 13h2M9 17v3M15 17v3"/></svg><span>Huchas</span></a>
+      <a href="#/analitica" data-t="analitica"><svg class="ic" viewBox="0 0 24 24"><path d="M21.2 15.9A10 10 0 1 1 8 2.8M22 12A10 10 0 0 0 12 2v10z"/></svg><span>Analítica</span></a>
+      <div class="lat-g">Invertir</div>
+      <a href="#/rendimientos" data-t="rendimientos"><svg class="ic" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span>Rendimientos</span></a>
+      <a href="#/lanzamientos" data-t="lanzamientos"><svg class="ic" viewBox="0 0 24 24"><path d="M5 15c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.1 2.1 0 0 0-2.9-.1zM12 15l-3-3a22 22 0 0 1 2-4A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22 22 0 0 1-4 2zM9 12H4s.5-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.5 4-2c1.1-1.6 0-5 0-5"/></svg><span>Lanzamientos</span></a>
+      <a href="#/mercado" data-t="mercado"><svg class="ic" viewBox="0 0 24 24"><path d="M3 3v18h18M7 14l3-3 3 2 5-6M18 7h-3M18 7v3"/></svg><span>Mercado</span></a>
+      <a href="#/explorar" data-t="explorar"><svg class="ic" viewBox="0 0 24 24"><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM4.9 19.1C1.5 15.7 3.4 8.3 9.1 4.6M19.1 4.9c3.4 3.4 1.5 10.8-4.2 14.5M2 12h1M21 12h1"/></svg><span>Promociones</span></a>
+      <a href="#/labs" data-t="labs" class="tab-labs"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><span>Labs <i class="beta">beta</i></span></a>
+      <div class="lat-g">Al día</div>
+      <a href="#/novedades" data-t="novedades"><svg class="ic" viewBox="0 0 24 24"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16M5 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg><span>Novedades</span></a>
+      <a href="#/alertas" data-t="alertas"><svg class="ic" viewBox="0 0 24 24"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg><span>Alertas</span></a>
+      <a href="#/favoritos" data-t="favoritos"><svg class="ic" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><span>Favoritos</span></a>
+      <a href="#/agentes" data-t="agentes"><svg class="ic" viewBox="0 0 24 24"><path d="M12 8V4H8M4 8h16v12H4zM2 14h2M20 14h2M9 13v2M15 13v2"/></svg><span>Mi agente</span></a>
+      <a href="#/contratos" data-t="contratos"><svg class="ic" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M9 15l2 2 4-4"/></svg><span>Contratos</span></a>
+      <a href="#/perfil" data-t="perfil"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3zM9 12l2 2 4-4"/></svg><span>Perfil y seguridad</span></a>
+    </nav>
+    <div class="lat-pie" id="latPie"></div>
+  </aside>
+
+  <div class="telefono">
+    <header class="sup" id="sup">
+      <img src="/space.med/plataforma-en-linea/marca/space-med-simbolo.svg" alt="" class="simb">
+      <div class="sup-t"><div class="eti" id="supEti">space.med</div><div class="sup-n" id="supN">&nbsp;</div></div>
+      <h1 class="sup-titulo" id="supTitulo"></h1>
+      <span class="sp"></span>
+      <span class="vivo off" id="vivo" title="Conexión en vivo"></span>
+      <button class="vista-btn" id="vistaBtn" aria-label="Cambiar entre vista móvil y vista escritorio"></button><button class="icn-btn" id="walletBtn" aria-label="Billetera"><svg class="ic" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h13v4M3 7v11a2 2 0 0 0 2 2h15V9H5a2 2 0 0 1-2-2zM16.5 14.5h.01"/></svg></button><button class="icn-btn" id="campana" aria-label="Avisos"><svg class="ic" viewBox="0 0 24 24"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg><i id="badge" class="oculto"></i></button><button class="av-btn" id="avBtn" aria-label="Perfil"></button>
+    </header>
+    <main id="v" class="v"></main>
+    <div class="splash" id="splash"><img src="/space.med/plataforma-en-linea/marca/space-med-simbolo-animado.svg" alt=""><img src="/space.med/plataforma-en-linea/marca/space-med-logotipo.svg" alt="space.med" class="splash-l"><div class="eti">capital que se libera con evidencia</div></div>
+    <nav class="tabs" id="tabs">
+      <a href="#/inicio" data-t="inicio"><svg class="ic" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-6h4v6"/></svg><span>Inicio</span></a>
+      <a href="#/invertir" data-t="invertir"><svg class="ic" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span>Invertir</span></a>
+      <a href="#/mercado" data-t="mercado"><svg class="ic" viewBox="0 0 24 24"><path d="M3 3v18h18M7 14l3-3 3 2 5-6M18 7h-3M18 7v3"/></svg><span>Mercado</span></a>
+      <a href="#/cartera" data-t="cartera"><svg class="ic" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5"/></svg><span>Cartera</span></a>
+      <a href="#/mas" data-t="mas"><svg class="ic" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg><span>Más</span></a>
+    </nav>
+  </div>
+</div>
+<script type="module" src="/space.med/plataforma-en-linea/app/app.js"></script>
+</body>
+</html>
